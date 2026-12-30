@@ -1,0 +1,3137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="kiln">
+  <title>春季学期每周中文作业本｜第 1–6 课（1月4日–4月29日）</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: unbleached linen and river clay (Kiln) */
+      --background: #f4f1ea;
+      --surface-container-low: #ebe6db;
+      --surface-container: #e3ddd0;
+      --surface-container-high: #d9d1c2;
+      --surface-paper: #faf8f3;
+
+      /* Ink */
+      --on-surface: #1c1b18;
+      --on-surface-variant: #5e5a51;
+
+      /* Rules */
+      --outline: #1c1b18;
+      --outline-variant: #d2cbbd;
+
+      /* Accents */
+      --primary: #1c1b18;
+      --on-primary: #f4f1ea;
+      --primary-container: #ebe6db;
+      --on-primary-container: #1c1b18;
+      --secondary: #4a5d46;
+      --secondary-soft: #e3eadf;
+      --tertiary: #9e3b2b;
+      --tertiary-soft: #f5e5e1;
+      --error: #9e2a22;
+      --on-error: #f4f1ea;
+
+      /* Semantic */
+      --positive: #3b5937;
+      --positive-soft: #e0eadc;
+      --warning: #8a6220;
+      --warning-soft: #f3ead7;
+      --focus: #4a5d46;
+
+      /* Data series */
+      --data-1: #4a5d46;
+      --data-2: #9e3b2b;
+      --data-3: #1c1b18;
+      --data-4: #8a6f48;
+      --data-context: #c7bfb0;
+
+      /* Fonts */
+      --font-headline: 'Noto Serif SC', 'Shippori Mincho', serif;
+      --font-body: 'Noto Sans SC', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans SC', monospace;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --rule-sumi-left: 2px solid var(--outline);
+      --rule-moss-left: 3px solid var(--secondary);
+      --rule-cinnabar-left: 3px solid var(--tertiary);
+      --rule-sumi: 1px solid var(--outline);
+      --rule-linen: 1px solid var(--outline-variant);
+      --label-tracking: 0.08em;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1220px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Header / Masthead */
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-lg);
+      padding-bottom: var(--space-lg);
+      border-bottom: var(--rule-sumi);
+    }
+    .masthead-main { flex: 1; }
+    .kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+      letter-spacing: var(--label-tracking);
+    }
+    .display-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      line-height: 1.15;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .subhead-moss {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0;
+      line-height: 1.45;
+    }
+    .seal-stamp {
+      border: 1px solid var(--tertiary);
+      color: var(--tertiary);
+      font-family: var(--font-headline);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      padding: 0.45rem 0.35rem;
+      writing-mode: vertical-rl;
+      flex-shrink: 0;
+      background-color: var(--surface-paper);
+    }
+
+    /* Top KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .washi-card {
+      background-color: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .washi-card .card-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .washi-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.625rem;
+      line-height: 1.2;
+      color: var(--on-surface);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .washi-card .note {
+      color: var(--secondary);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      margin-top: var(--space-xs);
+    }
+
+    /* Control Bar: Pinyin / English toggles + Speech Controller */
+    .toolbar-panel {
+      background-color: var(--surface-paper);
+      border: var(--rule-linen);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .switch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0.5rem 0.875rem;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      cursor: pointer;
+      font-weight: 500;
+      transition: background-color var(--dur-micro) var(--ease-in-out), color var(--dur-micro) var(--ease-in-out);
+    }
+    .switch-btn:hover { background-color: var(--surface-container); }
+    .switch-btn[aria-pressed="true"] {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .switch-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: var(--rounded);
+      border: 1px solid currentColor;
+      background-color: transparent;
+      flex-shrink: 0;
+    }
+    .switch-btn[aria-pressed="true"] .switch-dot {
+      background-color: var(--on-primary);
+    }
+    .switch-en {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      opacity: 0.85;
+    }
+
+    /* TTS Bar */
+    .tts-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .tts-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: 0.375rem 0.75rem;
+      background-color: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      max-width: 340px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .tts-status-pill.is-speaking {
+      background-color: var(--secondary-soft);
+      border-color: var(--secondary);
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .tts-status-pill.is-error {
+      background-color: var(--tertiary-soft);
+      border-color: var(--tertiary);
+      color: var(--tertiary);
+    }
+    .rate-select {
+      min-height: 44px;
+      padding: 0.375rem 0.75rem;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background-color: var(--surface-paper);
+      cursor: pointer;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover:not(:disabled) { background-color: var(--surface-container-high); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover:not(:disabled) { background-color: var(--secondary); border-color: var(--secondary); }
+    .btn-accent {
+      background-color: var(--secondary);
+      border-color: var(--secondary);
+      color: var(--on-primary);
+    }
+    .btn-sm {
+      min-height: 36px;
+      padding: 0.25rem 0.625rem;
+      font-size: 0.8125rem;
+    }
+    .speak-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-height: 34px;
+      padding: 0.25rem 0.6rem;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      background-color: var(--surface-paper);
+      color: var(--secondary);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .speak-btn:hover {
+      background-color: var(--secondary-soft);
+      border-color: var(--secondary);
+    }
+    .speak-btn.is-active {
+      background-color: var(--secondary);
+      border-color: var(--secondary);
+      color: var(--on-primary);
+    }
+
+    /* Main Workspace Layout: Weekly Schedule Sidebar + Active Homework Canvas */
+    .workspace {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    /* Schedule Sidebar */
+    .schedule-rail {
+      background-color: var(--surface-paper);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .rail-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--rule-sumi);
+      margin-bottom: var(--space-sm);
+    }
+    .rail-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.0625rem;
+      margin: 0;
+    }
+    .rail-filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: var(--space-sm);
+    }
+    .lesson-pill {
+      padding: 0.25rem 0.5rem;
+      min-height: 32px;
+      border: 1px solid var(--outline-variant);
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded);
+      font-size: 0.75rem;
+      cursor: pointer;
+    }
+    .lesson-pill.is-active {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .week-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 680px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .week-item {
+      width: 100%;
+      text-align: left;
+      padding: 0.625rem 0.75rem;
+      border: 1px solid var(--outline-variant);
+      border-left: 3px solid transparent;
+      border-radius: var(--rounded);
+      background-color: var(--surface-paper);
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 4px var(--space-sm);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .week-item:hover { background-color: var(--surface-container-low); }
+    .week-item.is-selected {
+      background-color: var(--surface-container-low);
+      border-color: var(--outline);
+      border-left: 3px solid var(--tertiary);
+    }
+    .week-item.is-done {
+      border-left-color: var(--positive);
+    }
+    .week-date {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--secondary);
+      font-weight: 500;
+    }
+    .week-name {
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--on-surface);
+    }
+    .week-sub {
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+      grid-column: 1 / -1;
+    }
+    .week-badge {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      padding: 0.1rem 0.4rem;
+      border-radius: var(--rounded);
+      background-color: var(--surface-container);
+      color: var(--on-surface-variant);
+      align-self: start;
+    }
+    .week-item.is-done .week-badge {
+      background-color: var(--positive-soft);
+      color: var(--positive);
+      font-weight: 600;
+    }
+
+    /* Active Week Canvas */
+    .homework-canvas {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .week-banner {
+      background-color: var(--surface-container-low);
+      border-left: var(--rule-cinnabar-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: var(--space-md);
+    }
+    .week-banner h2 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      margin: 0.25rem 0 0;
+    }
+    .week-meta-en {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin-top: 0.25rem;
+    }
+    .week-nav-btns {
+      display: flex;
+      gap: var(--space-sm);
+    }
+
+    /* Section Card */
+    .section-card {
+      background-color: var(--surface-paper);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+    }
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--rule-sumi);
+      margin-bottom: var(--space-md);
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.1875rem;
+      margin: 0;
+    }
+    .section-subtitle {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin-top: 2px;
+    }
+
+    /* Bilingual & Pinyin Annotation Blocks */
+    .py-line {
+      display: none;
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      color: var(--secondary);
+      font-weight: 500;
+      line-height: 1.4;
+      margin-top: 2px;
+    }
+    .en-line {
+      display: none;
+      font-size: 0.84375rem;
+      color: var(--on-surface-variant);
+      line-height: 1.45;
+      margin-top: 2px;
+    }
+    body.show-pinyin .py-line { display: block; }
+    body.show-english .en-line { display: block; }
+
+    /* Pinyin Quiz Items */
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .q-card {
+      background-color: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .q-card.is-correct { border-left: 3px solid var(--positive); }
+    .q-card.is-wrong { border-left: 3px solid var(--error); }
+    .q-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .q-word {
+      font-family: var(--font-headline);
+      font-size: 1.375rem;
+      font-weight: 600;
+    }
+    .q-num {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+      margin-right: 0.35rem;
+    }
+    .opt-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .opt-list.is-stacked { grid-template-columns: 1fr; }
+    .opt-btn {
+      text-align: left;
+      min-height: 44px;
+      padding: 0.45rem 0.65rem;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      background-color: var(--surface-paper);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .opt-btn:hover { background-color: var(--surface-container); }
+    .opt-btn.is-chosen-correct {
+      background-color: var(--positive-soft);
+      border-color: var(--positive);
+      color: var(--positive);
+      font-weight: 600;
+    }
+    .opt-btn.is-chosen-wrong {
+      background-color: var(--tertiary-soft);
+      border-color: var(--error);
+      color: var(--error);
+    }
+    .opt-btn.is-reveal-correct {
+      border-color: var(--positive);
+      background-color: var(--positive-soft);
+    }
+    .q-feedback {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      min-height: 1.25rem;
+    }
+    .q-feedback.ok { color: var(--positive); }
+    .q-feedback.err { color: var(--error); }
+
+    /* Reading Passage / Dialogue Box */
+    .reading-box {
+      background-color: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      margin-bottom: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .sentence-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      padding: var(--space-xs) 0;
+      border-bottom: 1px dashed var(--outline-variant);
+    }
+    .sentence-row:last-child { border-bottom: none; }
+    .sentence-content { flex: 1; }
+    .zh-text {
+      font-size: 1.0625rem;
+      font-weight: 500;
+      color: var(--on-surface);
+    }
+    .speaker-tag {
+      display: inline-block;
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.1rem 0.45rem;
+      border-radius: var(--rounded);
+      background-color: var(--surface-container);
+      color: var(--secondary);
+      margin-right: 0.4rem;
+    }
+
+    /* Unscramble Interactive Builder */
+    .unscramble-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .unscramble-card {
+      background-color: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .answer-tray {
+      min-height: 52px;
+      padding: var(--space-sm);
+      background-color: var(--surface-paper);
+      border: 1px dashed var(--outline);
+      border-radius: var(--rounded);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip-bank {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .word-chip {
+      min-height: 40px;
+      padding: 0.35rem 0.7rem;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background-color: var(--surface-paper);
+      cursor: pointer;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .word-chip:hover:not(:disabled) { background-color: var(--surface-container); }
+    .word-chip:disabled { opacity: 0.35; cursor: not-allowed; }
+    .word-chip.is-placed {
+      background-color: var(--secondary-soft);
+      border-color: var(--secondary);
+    }
+    .chip-py { font-size: 0.7rem; color: var(--secondary); display: none; }
+    .chip-en { font-size: 0.7rem; color: var(--on-surface-variant); display: none; }
+    body.show-pinyin .chip-py { display: block; }
+    body.show-english .chip-en { display: block; }
+    .unscramble-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .answer-reveal {
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-paper);
+      border-left: 2px solid var(--secondary);
+      font-size: 0.9375rem;
+    }
+
+    /* Sentence Writing Cards */
+    .writing-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .writing-card {
+      background-color: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .target-word-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .target-word {
+      font-family: var(--font-headline);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .writing-label {
+      display: block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      margin-bottom: 4px;
+    }
+    .sentence-input {
+      width: 100%;
+      min-height: 68px;
+      padding: 0.625rem 0.75rem;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background-color: var(--surface-paper);
+      resize: vertical;
+      line-height: 1.5;
+    }
+    .writing-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    .sample-box {
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-paper);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+    }
+
+    /* Footer */
+    .page-footer {
+      border-top: var(--rule-linen);
+      padding-top: var(--space-md);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 900px) {
+      .workspace { grid-template-columns: 1fr; }
+      .week-list { max-height: 300px; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-sm); gap: var(--space-md); }
+      .kpi-grid { grid-template-columns: 1fr; }
+      .opt-list { grid-template-columns: 1fr; }
+      .masthead { flex-direction: column; }
+      .seal-stamp { writing-mode: horizontal-tb; align-self: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- Masthead -->
+    <header class="masthead">
+      <div class="masthead-main">
+        <div class="kicker">2027 春季学期 · 1月4日 — 4月29日 · 第 1 课至第 6 课</div>
+        <h1 class="display-title">每周中文作业与朗读练习册</h1>
+        <p class="subhead-moss">涵盖看字选拼音、课文阅读、对话测验、句子重组与生词造句｜支持拼音／英文切换与中文朗读</p>
+      </div>
+      <div class="seal-stamp" aria-hidden="true">中文习作</div>
+    </header>
+
+    <!-- Progress KPI Strip -->
+    <section class="kpi-grid" aria-label="学习进度总览">
+      <div class="washi-card">
+        <div class="card-label">学期总进度 · OVERALL</div>
+        <div class="value" id="kpi-weeks">0 / 17 周</div>
+        <div class="note" id="kpi-percent">完成率 0% · 自动保存中</div>
+      </div>
+      <div class="washi-card">
+        <div class="card-label">客观题正确率 · ACCURACY</div>
+        <div class="value" id="kpi-accuracy">--%</div>
+        <div class="note" id="kpi-answered">已作答 0 题选择题与重组</div>
+      </div>
+      <div class="washi-card">
+        <div class="card-label">造句练习 · SENTENCES</div>
+        <div class="value" id="kpi-sentences">0 / 30 句</div>
+        <div class="note">第 1–6 课核心句型造句</div>
+      </div>
+      <div class="washi-card">
+        <div class="card-label">当前所在周 · ACTIVE WEEK</div>
+        <div class="value" id="kpi-current-week">第 1 周</div>
+        <div class="note" id="kpi-current-date">1月4日 – 1月10日</div>
+      </div>
+    </section>
+
+    <!-- Global Controls: Display Toggles & TTS Speech Bar -->
+    <section class="toolbar-panel" aria-label="显示与朗读控制栏">
+      <div class="toggle-group">
+        <button type="button" class="switch-btn" id="btn-toggle-pinyin" aria-pressed="false" onclick="togglePinyin()">
+          <span class="switch-dot" aria-hidden="true"></span>
+          <span>显示拼音</span>
+          <span class="switch-en">Show Pinyin</span>
+        </button>
+        <button type="button" class="switch-btn" id="btn-toggle-english" aria-pressed="false" onclick="toggleEnglish()">
+          <span class="switch-dot" aria-hidden="true"></span>
+          <span>显示英文</span>
+          <span class="switch-en">Show English</span>
+        </button>
+      </div>
+
+      <div class="tts-controls">
+        <div class="tts-status-pill" id="tts-status" role="status" aria-live="polite">
+          语音朗读就绪 (zh-CN)
+        </div>
+        <label for="tts-rate" class="sr-only">朗读语速</label>
+        <select id="tts-rate" class="rate-select" onchange="changeSpeechRate(this.value)" title="调整朗读语速">
+          <option value="0.75">0.75x 慢速</option>
+          <option value="0.95" selected>1.0x 标准</option>
+          <option value="1.15">1.15x 较快</option>
+        </select>
+        <button type="button" class="btn btn-sm" id="btn-tts-pause" onclick="togglePauseSpeech()" disabled>暂停</button>
+        <button type="button" class="btn btn-sm" id="btn-tts-stop" onclick="stopSpeech()" disabled>停止</button>
+      </div>
+    </section>
+
+    <!-- Main Workspace -->
+    <main class="workspace">
+      <!-- Left: 17-Week Calendar Navigation -->
+      <aside class="schedule-rail" aria-label="每周作业进度表">
+        <div class="rail-header">
+          <h2 class="rail-title">每周功课进度表</h2>
+          <span style="font-family:var(--font-label);font-size:0.75rem;color:var(--secondary);">1/4 – 4/29</span>
+        </div>
+        <div class="rail-filter" id="lesson-filter" role="group" aria-label="按课程筛选"></div>
+        <div class="week-list" id="week-list"></div>
+      </aside>
+
+      <!-- Right: Active Week Homework Workspace -->
+      <section class="homework-canvas" id="homework-canvas" aria-live="polite"></section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <div>资料来源：中文第 1 课至第 6 课课堂笔记与参考解答｜所有作业进度通过笔记本工作区安全保存。</div>
+      <div class="footer-actions">
+        <button type="button" class="btn btn-sm" onclick="exportSummary()">导出作业记录 (.txt)</button>
+        <button type="button" class="btn btn-sm" id="btn-reset-all" onclick="resetAllProgress(this)">重置全部进度</button>
+      </div>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+
+  <script>
+    // =========================================================================
+    // LESSON CONTENT (Simplified Chinese + Full Pinyin + English Translations)
+    // =========================================================================
+    const LESSONS = {
+      1: {
+        num: 1,
+        title: `第 1 课：放假去哪儿？`,
+        py: `Dì 1 kè: Fàngjià qù nǎr?`,
+        en: `Lesson 1: Where are you going for the holidays?`,
+        vocabQuiz: [
+          { w: `放假`, py: `fàngjià`, en: `to have a holiday / vacation`, opts: [`fángjià`, `fàngjià`, `fàngjiǎ`, `fāngjià`], ans: 1 },
+          { w: `飞机`, py: `fēijī`, en: `airplane`, opts: [`fēijī`, `féijī`, `fěijī`, `fēijǐ`], ans: 0 },
+          { w: `火车`, py: `huǒchē`, en: `train`, opts: [`huōchē`, `huóchē`, `huǒchē`, `huòchē`], ans: 2 },
+          { w: `公交车`, py: `gōngjiāochē`, en: `public bus`, opts: [`gōngjiāochē`, `gǒngjiāochē`, `gōngjiǎochē`, `gòngjiāochē`], ans: 0 },
+          { w: `出租车`, py: `chūzūchē`, en: `taxi`, opts: [`chūzúchē`, `chūzūchē`, `chúzūchē`, `chūzǔchē`], ans: 1 },
+          { w: `地铁`, py: `dìtiě`, en: `subway / metro`, opts: [`dìtiě`, `dìtiē`, `dītiě`, `dìtiè`], ans: 0 },
+          { w: `歌剧院`, py: `gējùyuàn`, en: `opera house`, opts: [`gējúyuàn`, `gējùyuán`, `gējùyuàn`, `gějùyuàn`], ans: 2 },
+          { w: `市中心`, py: `shì zhōngxīn`, en: `city center / downtown`, opts: [`shí zhōngxīn`, `shì zhōngxīn`, `shì zhǒngxīn`, `shǐ zhōngxīn`], ans: 1 },
+          { w: `自行车`, py: `zìxíngchē`, en: `bicycle`, opts: [`zìxíngchē`, `zìxǐngchē`, `zīxíngchē`, `zìxìngchē`], ans: 0 },
+          { w: `小时`, py: `xiǎoshí`, en: `hour`, opts: [`xiāoshí`, `xiǎoshī`, `xiǎoshí`, `xiàoshí`], ans: 2 }
+        ],
+        passage: [
+          { zh: `放假了，我和我的家人坐飞机去了澳大利亚。`, py: `Fàngjià le, wǒ hé wǒ de jiārén zuò fēijī qù le Àodàlìyà.`, en: `The holiday began, and my family and I took a plane to Australia.` },
+          { zh: `澳大利亚有火车、公交车和出租车。`, py: `Àodàlìyà yǒu huǒchē, gōngjiāochē hé chūzūchē.`, en: `Australia has trains, buses, and taxis.` },
+          { zh: `在悉尼，我们开车去了蓝山，还坐船去了歌剧院。`, py: `Zài Xīní, wǒmen kāichē qù le Lánshān, hái zuòchuán qù le Gējùyuàn.`, en: `In Sydney, we drove to the Blue Mountains and also took a boat to the Opera House.` },
+          { zh: `悉尼没有地铁，妈妈最喜欢坐火车去市中心买东西。`, py: `Xīní méiyǒu dìtiě, māma zuì xǐhuan zuò huǒchē qù shì zhōngxīn mǎi dōngxi.`, en: `Sydney doesn't have a subway; Mom likes taking the train downtown to go shopping best.` }
+        ],
+        passageQuiz: [
+          {
+            q: `“我”和家人是怎么去澳大利亚的？`,
+            py: `"Wǒ" hé jiārén shì zěnme qù Àodàlìyà de?`,
+            en: `How did "I" and my family go to Australia?`,
+            opts: [
+              { zh: `坐火车`, py: `zuò huǒchē`, en: `by train` },
+              { zh: `坐飞机`, py: `zuò fēijī`, en: `by plane` },
+              { zh: `开车`, py: `kāichē`, en: `by car` },
+              { zh: `坐船`, py: `zuòchuán`, en: `by boat` }
+            ],
+            ans: 1
+          },
+          {
+            q: `在悉尼，没有哪种交通工具？`,
+            py: `Zài Xīní, méiyǒu nǎ zhǒng jiāotōng gōngjù?`,
+            en: `Which means of transport does Sydney not have?`,
+            opts: [
+              { zh: `火车`, py: `huǒchē`, en: `train` },
+              { zh: `公交车`, py: `gōngjiāochē`, en: `bus` },
+              { zh: `出租车`, py: `chūzūchē`, en: `taxi` },
+              { zh: `地铁`, py: `dìtiě`, en: `subway` }
+            ],
+            ans: 3
+          },
+          {
+            q: `妈妈最喜欢坐火车去市中心做什么？`,
+            py: `Māma zuì xǐhuan zuò huǒchē qù shì zhōngxīn zuò shénme?`,
+            en: `What does Mom like doing most when taking the train downtown?`,
+            opts: [
+              { zh: `看歌剧`, py: `kàn gējù`, en: `watch an opera` },
+              { zh: `买东西`, py: `mǎi dōngxi`, en: `go shopping` },
+              { zh: `去蓝山`, py: `qù Lánshān`, en: `go to the Blue Mountains` },
+              { zh: `骑自行车`, py: `qí zìxíngchē`, en: `ride a bicycle` }
+            ],
+            ans: 1
+          }
+        ],
+        dialogue: [
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `爸爸，我们明天去哪儿玩儿？`, py: `Bàba, wǒmen míngtiān qù nǎr wánr?`, en: `Dad, where are we going to have fun tomorrow?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Dad`, zh: `你们想去奥林匹克公园骑自行车，还是去中国城买东西？`, py: `Nǐmen xiǎng qù Àolínpǐkè Gōngyuán qí zìxíngchē, háishi qù Zhōngguóchéng mǎi dōngxi?`, en: `Do you want to ride bicycles at Olympic Park or go shopping in Chinatown?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `我想去中国城。我们怎么去？`, py: `Wǒ xiǎng qù Zhōngguóchéng. Wǒmen zěnme qù?`, en: `I want to go to Chinatown. How do we get there?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Dad`, zh: `我们可以开车去。`, py: `Wǒmen kěyǐ kāichē qù.`, en: `We can drive there.` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `这儿有公交车吗？`, py: `Zhèr yǒu gōngjiāochē ma?`, en: `Is there a bus here?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Dad`, zh: `没有。`, py: `Méiyǒu.`, en: `No.` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `从这里到中国城，很远吗？`, py: `Cóng zhèlǐ dào Zhōngguóchéng, hěn yuǎn ma?`, en: `Is it very far from here to Chinatown?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Dad`, zh: `不远，开车只要半个小时。`, py: `Bù yuǎn, kāichē zhǐyào bàn ge xiǎoshí.`, en: `Not far, it only takes half an hour by car.` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `太棒了！`, py: `Tài bàng le!`, en: `Awesome!` }
+        ],
+        dialogueQuiz: [
+          {
+            q: `女孩明天想去哪里？`,
+            py: `Nǚhái míngtiān xiǎng qù nǎlǐ?`,
+            en: `Where does the girl want to go tomorrow?`,
+            opts: [
+              { zh: `奥林匹克公园`, py: `Àolínpǐkè Gōngyuán`, en: `Olympic Park` },
+              { zh: `蓝山`, py: `Lánshān`, en: `Blue Mountains` },
+              { zh: `中国城`, py: `Zhōngguóchéng`, en: `Chinatown` },
+              { zh: `歌剧院`, py: `Gējùyuàn`, en: `Opera House` }
+            ],
+            ans: 2
+          },
+          {
+            q: `他们打算怎么去中国城？`,
+            py: `Tāmen dǎsuàn zěnme qù Zhōngguóchéng?`,
+            en: `How do they plan to go to Chinatown?`,
+            opts: [
+              { zh: `坐公交车`, py: `zuò gōngjiāochē`, en: `take a bus` },
+              { zh: `开车`, py: `kāichē`, en: `drive` },
+              { zh: `骑自行车`, py: `qí zìxíngchē`, en: `ride a bicycle` },
+              { zh: `坐地铁`, py: `zuò dìtiě`, en: `take the subway` }
+            ],
+            ans: 1
+          },
+          {
+            q: `从这里开车到中国城要多久？`,
+            py: `Cóng zhèlǐ kāichē dào Zhōngguóchéng yào duōjiǔ?`,
+            en: `How long does it take to drive from here to Chinatown?`,
+            opts: [
+              { zh: `一个小时`, py: `yī ge xiǎoshí`, en: `one hour` },
+              { zh: `两个小时`, py: `liǎng ge xiǎoshí`, en: `two hours` },
+              { zh: `半个小时`, py: `bàn ge xiǎoshí`, en: `half an hour` },
+              { zh: `十五分钟`, py: `shíwǔ fēnzhōng`, en: `fifteen minutes` }
+            ],
+            ans: 2
+          }
+        ],
+        unscramble: [
+          {
+            pieces: [
+              { zh: `去了`, py: `qù le`, en: `went to` },
+              { zh: `我和我的家人`, py: `wǒ hé wǒ de jiārén`, en: `my family and I` },
+              { zh: `澳大利亚`, py: `Àodàlìyà`, en: `Australia` },
+              { zh: `坐飞机`, py: `zuò fēijī`, en: `by plane` }
+            ],
+            ans: `我和我的家人坐飞机去了澳大利亚。`,
+            ansOrder: [1, 3, 0, 2],
+            py: `Wǒ hé wǒ de jiārén zuò fēijī qù le Àodàlìyà.`,
+            en: `My family and I went to Australia by plane.`
+          },
+          {
+            pieces: [
+              { zh: `歌剧院`, py: `Gējùyuàn`, en: `the Opera House` },
+              { zh: `我们`, py: `wǒmen`, en: `we` },
+              { zh: `蓝山，`, py: `Lánshān,`, en: `the Blue Mountains,` },
+              { zh: `开车去了`, py: `kāichē qù le`, en: `drove to` },
+              { zh: `还坐船去了`, py: `hái zuòchuán qù le`, en: `and also took a boat to` }
+            ],
+            ans: `我们开车去了蓝山，还坐船去了歌剧院。`,
+            ansOrder: [1, 3, 2, 4, 0],
+            py: `Wǒmen kāichē qù le Lánshān, hái zuòchuán qù le Gējùyuàn.`,
+            en: `We drove to the Blue Mountains and also took a boat to the Opera House.`
+          },
+          {
+            pieces: [
+              { zh: `坐火车`, py: `zuò huǒchē`, en: `take the train` },
+              { zh: `妈妈`, py: `māma`, en: `Mom` },
+              { zh: `去市中心`, py: `qù shì zhōngxīn`, en: `to go downtown` },
+              { zh: `最喜欢`, py: `zuì xǐhuan`, en: `likes best to` },
+              { zh: `买东西`, py: `mǎi dōngxi`, en: `go shopping` }
+            ],
+            ans: `妈妈最喜欢坐火车去市中心买东西。`,
+            ansOrder: [1, 3, 0, 2, 4],
+            py: `Māma zuì xǐhuan zuò huǒchē qù shì zhōngxīn mǎi dōngxi.`,
+            en: `Mom likes taking the train downtown to shop best.`
+          },
+          {
+            pieces: [
+              { zh: `骑自行车，`, py: `qí zìxíngchē,`, en: `ride bicycles,` },
+              { zh: `你们想去`, py: `nǐmen xiǎng qù`, en: `do you want to go to` },
+              { zh: `还是去`, py: `háishi qù`, en: `or go to` },
+              { zh: `公园`, py: `gōngyuán`, en: `the park` },
+              { zh: `中国城？`, py: `Zhōngguóchéng?`, en: `Chinatown?` }
+            ],
+            ans: `你们想去公园骑自行车，还是去中国城？`,
+            ansOrder: [1, 3, 0, 2, 4],
+            py: `Nǐmen xiǎng qù gōngyuán qí zìxíngchē, háishi qù Zhōngguóchéng?`,
+            en: `Do you want to go to the park to ride bicycles, or go to Chinatown?`
+          },
+          {
+            pieces: [
+              { zh: `半个小时`, py: `bàn ge xiǎoshí`, en: `half an hour` },
+              { zh: `到中国城，`, py: `dào Zhōngguóchéng,`, en: `to Chinatown,` },
+              { zh: `开车`, py: `kāichē`, en: `driving` },
+              { zh: `从这里`, py: `cóng zhèlǐ`, en: `from here` },
+              { zh: `只要`, py: `zhǐyào`, en: `only takes` }
+            ],
+            ans: `从这里到中国城，开车只要半个小时。`,
+            ansOrder: [3, 1, 2, 4, 0],
+            py: `Cóng zhèlǐ dào Zhōngguóchéng, kāichē zhǐyào bàn ge xiǎoshí.`,
+            en: `From here to Chinatown, it only takes half an hour by car.`
+          }
+        ],
+        sentences: [
+          { w: `坐`, py: `zuò`, en: `to travel by / take (a vehicle)`, sample: `爸爸每天坐火车去市中心上班。`, samplePy: `Bàba měitiān zuò huǒchē qù shì zhōngxīn shàngbān.`, sampleEn: `Dad takes the train downtown to work every day.` },
+          { w: `还`, py: `hái`, en: `also / in addition`, sample: `周末我们去了公园，还去了博物馆。`, samplePy: `Zhōumò wǒmen qù le gōngyuán, hái qù le bówùguǎn.`, sampleEn: `On the weekend we went to the park, and we also went to the museum.` },
+          { w: `从……到……`, py: `cóng ... dào ...`, en: `from ... to ...`, sample: `从我家到学校坐公交车只要十五分钟。`, samplePy: `Cóng wǒ jiā dào xuéxiào zuò gōngjiāochē zhǐyào shíwǔ fēnzhōng.`, sampleEn: `From my home to school, taking the bus only takes 15 minutes.` },
+          { w: `可以`, py: `kěyǐ`, en: `can / may`, sample: `明天天气很好，我们可以去公园骑自行车。`, samplePy: `Míngtiān tiānqì hěn hǎo, wǒmen kěyǐ qù gōngyuán qí zìxíngchē.`, sampleEn: `The weather is great tomorrow; we can go ride bicycles in the park.` },
+          { w: `怎么`, py: `zěnme`, en: `how / by what means`, sample: `请问，去悉尼歌剧院怎么走？`, samplePy: `Qǐngwèn, qù Xīní Gējùyuàn zěnme zǒu?`, sampleEn: `Excuse me, how do you get to the Sydney Opera House?` }
+        ]
+      },
+
+      2: {
+        num: 2,
+        title: `第 2 课：天气怎么样？`,
+        py: `Dì 2 kè: Tiānqì zěnmeyàng?`,
+        en: `Lesson 2: How is the weather?`,
+        vocabQuiz: [
+          { w: `天气`, py: `tiānqì`, en: `weather`, opts: [`tiānqǐ`, `tiānqì`, `tiánqì`, `tiǎnqì`], ans: 1 },
+          { w: `晴天`, py: `qíngtiān`, en: `sunny day`, opts: [`qīngtiān`, `qíngtiān`, `qǐngtiān`, `qìngtiān`], ans: 1 },
+          { w: `气温`, py: `qìwēn`, en: `air temperature`, opts: [`qìwēn`, `qìwén`, `qǐwēn`, `qīwēn`], ans: 0 },
+          { w: `阴天`, py: `yīntiān`, en: `overcast / cloudy day`, opts: [`yíntiān`, `yǐntiān`, `yīntiān`, `yìntiān`], ans: 2 },
+          { w: `多云`, py: `duō yún`, en: `cloudy (with some sun)`, opts: [`duō yún`, `duō yūn`, `duǒ yún`, `duò yún`], ans: 0 },
+          { w: `刮风`, py: `guā fēng`, en: `to blow wind / windy`, opts: [`guǎ fēng`, `guá fēng`, `guā fēng`, `guā féng`], ans: 2 },
+          { w: `零下`, py: `líng xià`, en: `below zero`, opts: [`líng xià`, `lǐng xià`, `líng xiá`, `lìng xià`], ans: 0 },
+          { w: `季节`, py: `jìjié`, en: `season`, opts: [`jījié`, `jìjiě`, `jìjié`, `jǐjié`], ans: 2 },
+          { w: `凉快`, py: `liángkuài`, en: `cool and pleasant`, opts: [`liángkuài`, `liǎngkuài`, `liángkuǎi`, `liàngkuài`], ans: 0 },
+          { w: `暖和`, py: `nuǎnhuo`, en: `warm`, opts: [`nuǎnhé`, `nuǎnhuo`, `nuānhuo`, `nuànhuo`], ans: 1 }
+        ],
+        passage: [
+          { zh: `悉尼今天是晴天，气温最高三十五度，最低十八度。明天是阴天。`, py: `Xīní jīntiān shì qíngtiān, qìwēn zuì gāo sānshíwǔ dù, zuì dī shíbā dù. Míngtiān shì yīntiān.`, en: `Sydney is sunny today, with a high of 35 degrees and a low of 18 degrees. Tomorrow will be overcast.` },
+          { zh: `台北今天白天多云，晚上有雨，气温二十八度左右。明天也有雨。`, py: `Táiběi jīntiān báitiān duō yún, wǎnshang yǒu yǔ, qìwēn èrshíbā dù zuǒyòu. Míngtiān yě yǒu yǔ.`, en: `Taipei is cloudy during the day today with rain at night, around 28 degrees. Tomorrow will also rain.` },
+          { zh: `巴黎今天一天都下雪。气温零到零下三度。明天会刮风。`, py: `Bālí jīntiān yī tiān dōu xiàxuě. Qìwēn líng dào líng xià sān dù. Míngtiān huì guā fēng.`, en: `Paris is snowing all day today. The temperature is 0 to -3 degrees. Tomorrow it will be windy.` }
+        ],
+        passageQuiz: [
+          {
+            q: `悉尼今天的天气怎么样？`,
+            py: `Xīní jīntiān de tiānqì zěnmeyàng?`,
+            en: `How is the weather in Sydney today?`,
+            opts: [
+              { zh: `阴天`, py: `yīntiān`, en: `overcast` },
+              { zh: `晴天`, py: `qíngtiān`, en: `sunny` },
+              { zh: `多云`, py: `duō yún`, en: `cloudy` },
+              { zh: `下雪`, py: `xiàxuě`, en: `snowing` }
+            ],
+            ans: 1
+          },
+          {
+            q: `台北今天什么时候有雨？`,
+            py: `Táiběi jīntiān shénme shíhou yǒu yǔ?`,
+            en: `When will it rain in Taipei today?`,
+            opts: [
+              { zh: `白天`, py: `báitiān`, en: `daytime` },
+              { zh: `晚上`, py: `wǎnshang`, en: `evening / night` },
+              { zh: `一天都下`, py: `yī tiān dōu xià`, en: `all day` },
+              { zh: `今天没有雨`, py: `jīntiān méiyǒu yǔ`, en: `no rain today` }
+            ],
+            ans: 1
+          },
+          {
+            q: `巴黎明天的天气怎么样？`,
+            py: `Bālí míngtiān de tiānqì zěnmeyàng?`,
+            en: `How is the weather in Paris tomorrow?`,
+            opts: [
+              { zh: `会下雪`, py: `huì xiàxuě`, en: `will snow` },
+              { zh: `是晴天`, py: `shì qíngtiān`, en: `sunny` },
+              { zh: `会刮风`, py: `huì guā fēng`, en: `will be windy` },
+              { zh: `气温二十八度`, py: `qìwēn èrshíbā dù`, en: `28 degrees` }
+            ],
+            ans: 2
+          }
+        ],
+        dialogue: [
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `北京一年有四个季节，现在是什么季节？`, py: `Běijīng yī nián yǒu sì ge jìjié, xiànzài shì shénme jìjié?`, en: `Beijing has four seasons in a year. What season is it now?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `现在是秋天。`, py: `Xiànzài shì qiūtiān.`, en: `It is autumn now.` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `天气怎么样？`, py: `Tiānqì zěnmeyàng?`, en: `How is the weather?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `我觉得天气很好，早上和晚上都很凉快，中午很暖和。`, py: `Wǒ juéde tiānqì hěn hǎo, zǎoshang hé wǎnshang dōu hěn liángkuài, zhōngwǔ hěn nuǎnhuo.`, en: `I think the weather is great—cool in the morning and evening, and warm at noon.` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `我去年夏天去了北京，天气非常热！现在气温多少度？`, py: `Wǒ qùnián xiàtiān qù le Běijīng, tiānqì fēicháng rè! Xiànzài qìwēn duōshao dù?`, en: `I went to Beijing last summer; it was super hot! What is the temperature now?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `气温二十度左右，不冷也不热。`, py: `Qìwēn èrshí dù zuǒyòu, bù lěng yě bù rè.`, en: `Around 20 degrees, neither cold nor hot.` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `明年冬天和春天的时候，我想去北京，因为我喜欢冷天气。`, py: `Míngnián dōngtiān hé chūntiān de shíhou, wǒ xiǎng qù Běijīng, yīnwèi wǒ xǐhuan lěng tiānqì.`, en: `Next winter and spring, I want to visit Beijing because I like cold weather.` }
+        ],
+        dialogueQuiz: [
+          {
+            q: `北京现在是什么季节？`,
+            py: `Běijīng xiànzài shì shénme jìjié?`,
+            en: `What season is it in Beijing now?`,
+            opts: [
+              { zh: `春天`, py: `chūntiān`, en: `spring` },
+              { zh: `夏天`, py: `xiàtiān`, en: `summer` },
+              { zh: `秋天`, py: `qiūtiān`, en: `autumn` },
+              { zh: `冬天`, py: `dōngtiān`, en: `winter` }
+            ],
+            ans: 2
+          },
+          {
+            q: `北京现在中午的天气怎么样？`,
+            py: `Běijīng xiànzài zhōngwǔ de tiānqì zěnmeyàng?`,
+            en: `How is the weather at noon in Beijing now?`,
+            opts: [
+              { zh: `很凉快`, py: `hěn liángkuài`, en: `very cool` },
+              { zh: `很暖和`, py: `hěn nuǎnhuo`, en: `very warm` },
+              { zh: `非常热`, py: `fēicháng rè`, en: `extremely hot` },
+              { zh: `很冷`, py: `hěn lěng`, en: `very cold` }
+            ],
+            ans: 1
+          },
+          {
+            q: `女孩为什么明年冬天和春天想去北京？`,
+            py: `Nǚhái wèishénme míngnián dōngtiān hé chūntiān xiǎng qù Běijīng?`,
+            en: `Why does the girl want to go to Beijing next winter and spring?`,
+            opts: [
+              { zh: `因为她喜欢热天气`, py: `yīnwèi tā xǐhuan rè tiānqì`, en: `because she likes hot weather` },
+              { zh: `因为她喜欢冷天气`, py: `yīnwèi tā xǐhuan lěng tiānqì`, en: `because she likes cold weather` },
+              { zh: `因为气温二十度左右`, py: `yīnwèi qìwēn èrshí dù zuǒyòu`, en: `because it is around 20 degrees` },
+              { zh: `因为秋天很凉快`, py: `yīnwèi qiūtiān hěn liángkuài`, en: `because autumn is cool` }
+            ],
+            ans: 1
+          }
+        ],
+        unscramble: [
+          {
+            pieces: [
+              { zh: `三十五度`, py: `sānshíwǔ dù`, en: `35 degrees` },
+              { zh: `悉尼`, py: `Xīní`, en: `Sydney` },
+              { zh: `气温最高`, py: `qìwēn zuì gāo`, en: `highest temperature` },
+              { zh: `今天是`, py: `jīntiān shì`, en: `is today` },
+              { zh: `晴天，`, py: `qíngtiān,`, en: `sunny,` }
+            ],
+            ans: `悉尼今天是晴天，气温最高三十五度。`,
+            ansOrder: [1, 3, 4, 2, 0],
+            py: `Xīní jīntiān shì qíngtiān, qìwēn zuì gāo sānshíwǔ dù.`,
+            en: `Sydney is sunny today, with a high temperature of 35 degrees.`
+          },
+          {
+            pieces: [
+              { zh: `晚上有雨`, py: `wǎnshang yǒu yǔ`, en: `rain at night` },
+              { zh: `台北`, py: `Táiběi`, en: `Taipei` },
+              { zh: `白天多云，`, py: `báitiān duō yún,`, en: `cloudy in the day,` },
+              { zh: `今天`, py: `jīntiān`, en: `today` }
+            ],
+            ans: `台北今天白天多云，晚上有雨。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Táiběi jīntiān báitiān duō yún, wǎnshang yǒu yǔ.`,
+            en: `Taipei is cloudy during the day today, with rain at night.`
+          },
+          {
+            pieces: [
+              { zh: `会刮风`, py: `huì guā fēng`, en: `will be windy` },
+              { zh: `巴黎`, py: `Bālí`, en: `Paris` },
+              { zh: `明天`, py: `míngtiān`, en: `tomorrow` },
+              { zh: `一天都下雪，`, py: `yī tiān dōu xiàxuě,`, en: `snows all day,` },
+              { zh: `今天`, py: `jīntiān`, en: `today` }
+            ],
+            ans: `巴黎今天一天都下雪，明天会刮风。`,
+            ansOrder: [1, 4, 3, 2, 0],
+            py: `Bālí jīntiān yī tiān dōu xiàxuě, míngtiān huì guā fēng.`,
+            en: `Paris is snowing all day today, and tomorrow it will be windy.`
+          },
+          {
+            pieces: [
+              { zh: `很暖和`, py: `hěn nuǎnhuo`, en: `is very warm` },
+              { zh: `早上和晚上`, py: `zǎoshang hé wǎnshang`, en: `morning and evening` },
+              { zh: `中午`, py: `zhōngwǔ`, en: `noon` },
+              { zh: `都很凉快，`, py: `dōu hěn liángkuài,`, en: `are both cool,` }
+            ],
+            ans: `早上和晚上都很凉快，中午很暖和。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Zǎoshang hé wǎnshang dōu hěn liángkuài, zhōngwǔ hěn nuǎnhuo.`,
+            en: `Mornings and evenings are cool, and noon is warm.`
+          },
+          {
+            pieces: [
+              { zh: `我想去北京`, py: `wǒ xiǎng qù Běijīng`, en: `I want to go to Beijing` },
+              { zh: `明年冬天`, py: `míngnián dōngtiān`, en: `next winter` },
+              { zh: `的时候，`, py: `de shíhou,`, en: `during,` },
+              { zh: `和春天`, py: `hé chūntiān`, en: `and spring` }
+            ],
+            ans: `明年冬天和春天的时候，我想去北京。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Míngnián dōngtiān hé chūntiān de shíhou, wǒ xiǎng qù Běijīng.`,
+            en: `During next winter and spring, I want to go to Beijing.`
+          }
+        ],
+        sentences: [
+          { w: `怎么样`, py: `zěnmeyàng`, en: `how is ...?`, sample: `今天悉尼的天气怎么样？`, samplePy: `Jīntiān Xīní de tiānqì zěnmeyàng?`, sampleEn: `How is the weather in Sydney today?` },
+          { w: `左右`, py: `zuǒyòu`, en: `around / approximately`, sample: `秋天的气温一般二十度左右。`, samplePy: `Qiūtiān de qìwēn yībān èrshí dù zuǒyòu.`, sampleEn: `Autumn temperatures are usually around 20 degrees.` },
+          { w: `会`, py: `huì`, en: `will (future likelihood)`, sample: `天气预报说周末会下雨。`, samplePy: `Tiānqì yùbào shuō zhōumò huì xiàyǔ.`, sampleEn: `The weather forecast says it will rain this weekend.` },
+          { w: `……的时候`, py: `... de shíhou`, en: `when ... / during ...`, sample: `下雪的时候，外面非常冷。`, samplePy: `Xiàxuě de shíhou, wàimiàn fēicháng lěng.`, sampleEn: `When it snows, it is very cold outside.` },
+          { w: `凉快`, py: `liángkuài`, en: `cool and refreshing`, sample: `晚上下雨以后，天气变得很凉快。`, samplePy: `Wǎnshang xiàyǔ yǐhòu, tiānqì biànde hěn liángkuài.`, sampleEn: `After raining at night, the weather becomes cool and pleasant.` }
+        ]
+      },
+
+      3: {
+        num: 3,
+        title: `第 3 课：我假期去了加拿大`,
+        py: `Dì 3 kè: Wǒ jiàqī qù le Jiānádà`,
+        en: `Lesson 3: I went to Canada during the holidays`,
+        vocabQuiz: [
+          { w: `假期`, py: `jiàqī`, en: `holiday / vacation`, opts: [`jiǎqī`, `jiàqī`, `jiàqí`, `jiāqī`], ans: 1 },
+          { w: `奶奶`, py: `nǎinai`, en: `grandmother (paternal)`, opts: [`nāinai`, `náinai`, `nǎinai`, `nàinai`], ans: 2 },
+          { w: `爬山`, py: `páshān`, en: `to climb a mountain / hike`, opts: [`pāshān`, `páshān`, `pǎshān`, `pàshān`], ans: 1 },
+          { w: `滑雪`, py: `huáxuě`, en: `to ski`, opts: [`huáxuě`, `huāxuě`, `huǎxuě`, `huáxué`], ans: 0 },
+          { w: `博物馆`, py: `bówùguǎn`, en: `museum`, opts: [`bōwùguǎn`, `bówúguǎn`, `bówùguǎn`, `bǒwùguǎn`], ans: 2 },
+          { w: `商店`, py: `shāngdiàn`, en: `shop / store`, opts: [`shāngdiàn`, `shángdiàn`, `shǎngdiàn`, `shāngdiǎn`], ans: 0 },
+          { w: `风景`, py: `fēngjǐng`, en: `scenery / landscape`, opts: [`fēngjīng`, `féngjǐng`, `fēngjǐng`, `fěngjǐng`], ans: 2 },
+          { w: `漂亮`, py: `piàoliang`, en: `pretty / beautiful`, opts: [`piāoliang`, `piáoliang`, `piǎoliang`, `piàoliang`], ans: 3 },
+          { w: `照片`, py: `zhàopiàn`, en: `photo / photograph`, opts: [`zhāopiàn`, `zháopiàn`, `zhǎopiàn`, `zhàopiàn`], ans: 3 },
+          { w: `动物园`, py: `dòngwùyuán`, en: `zoo`, opts: [`dòngwùyuán`, `dōngwùyuán`, `dòngwúyuán`, `dòngwùyuǎn`], ans: 0 }
+        ],
+        passage: [
+          { zh: `大家好，我是澳力。我假期去了加拿大多伦多看奶奶。`, py: `Dàjiā hǎo, wǒ shì Àolì. Wǒ jiàqī qù le Jiānádà Duōlúnduō kàn nǎinai.`, en: `Hello everyone, I am Ollie. During the holidays I went to Toronto, Canada to visit my grandma.` },
+          { zh: `我们在那儿爬山和滑雪，还去了博物馆。`, py: `Wǒmen zài nàr páshān hé huáxuě, hái qù le bówùguǎn.`, en: `We went hiking and skiing there, and also visited a museum.` },
+          { zh: `那儿的商店和饭馆很多，风景也很漂亮，我们拍了很多照片，还买了很多东西。`, py: `Nàr de shāngdiàn hé fànguǎn hěn duō, fēngjǐng yě hěn piàoliang, wǒmen pāi le hěn duō zhàopiàn, hái mǎi le hěn duō dōngxi.`, en: `There are many shops and restaurants there, and the scenery is beautiful; we took lots of photos and bought many things.` },
+          { zh: `虽然加拿大的天气很冷，但是我觉得加拿大非常好玩。谢谢大家。`, py: `Suīrán Jiānádà de tiānqì hěn lěng, dànshì wǒ juéde Jiānádà fēicháng hǎowán. Xièxie dàjiā.`, en: `Although Canada's weather is very cold, I think Canada is super fun. Thank you everyone.` }
+        ],
+        passageQuiz: [
+          {
+            q: `澳力假期去加拿大多伦多看谁？`,
+            py: `Àolì jiàqī qù Jiānádà Duōlúnduō kàn shéi?`,
+            en: `Who did Ollie go to Toronto, Canada to visit during the holiday?`,
+            opts: [
+              { zh: `爷爷`, py: `yéye`, en: `grandpa` },
+              { zh: `奶奶`, py: `nǎinai`, en: `grandma` },
+              { zh: `爸爸`, py: `bàba`, en: `dad` },
+              { zh: `朋友`, py: `péngyou`, en: `friend` }
+            ],
+            ans: 1
+          },
+          {
+            q: `澳力在加拿大没有做什么？`,
+            py: `Àolì zài Jiānádà méiyǒu zuò shénme?`,
+            en: `What did Ollie NOT do in Canada?`,
+            opts: [
+              { zh: `爬山和滑雪`, py: `páshān hé huáxuě`, en: `hiking and skiing` },
+              { zh: `去博物馆`, py: `qù bówùguǎn`, en: `go to the museum` },
+              { zh: `拍照片和买东西`, py: `pāi zhàopiàn hé mǎi dōngxi`, en: `take photos and shop` },
+              { zh: `去动物园`, py: `qù dòngwùyuán`, en: `go to the zoo` }
+            ],
+            ans: 3
+          },
+          {
+            q: `澳力觉得加拿大怎么样？`,
+            py: `Àolì juéde Jiānádà zěnmeyàng?`,
+            en: `What does Ollie think of Canada?`,
+            opts: [
+              { zh: `很冷，不好玩`, py: `hěn lěng, bù hǎowán`, en: `very cold, not fun` },
+              { zh: `虽然很冷，但是非常好玩`, py: `suīrán hěn lěng, dànshì fēicháng hǎowán`, en: `cold, yet super fun` },
+              { zh: `风景不漂亮`, py: `fēngjǐng bù piàoliang`, en: `scenery not pretty` },
+              { zh: `商店很少`, py: `shāngdiàn hěn shǎo`, en: `few shops` }
+            ],
+            ans: 1
+          }
+        ],
+        dialogue: [
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `澳力，你的中文真棒！你是在哪儿学中文的？`, py: `Àolì, nǐ de Zhōngwén zhēn bàng! Nǐ shì zài nǎr xué Zhōngwén de?`, en: `Ollie, your Chinese is awesome! Where did you learn Chinese?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Ollie`, zh: `我在澳大利亚学过一年。你去过澳大利亚吗？`, py: `Wǒ zài Àodàlìyà xué guo yī nián. Nǐ qù guo Àodàlìyà ma?`, en: `I studied it for a year in Australia. Have you ever been to Australia?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `去过，我七月去过悉尼。`, py: `Qù guo, wǒ qīyuè qù guo Xīní.`, en: `Yes, I went to Sydney in July.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Ollie`, zh: `是吗？你去了什么地方？`, py: `Shì ma? Nǐ qù le shénme dìfang?`, en: `Really? What places did you visit?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `我去了歌剧院和动物园，还去了中国城。`, py: `Wǒ qù le Gējùyuàn hé Dòngwùyuán, hái qù le Zhōngguóchéng.`, en: `I went to the Opera House and the Zoo, and also Chinatown.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Ollie`, zh: `你去了多久？`, py: `Nǐ qù le duōjiǔ?`, en: `How long did you stay?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `我去了两个星期。`, py: `Wǒ qù le liǎng ge xīngqī.`, en: `I went for two weeks.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Ollie`, zh: `你觉得悉尼的天气怎么样？`, py: `Nǐ juéde Xīní de tiānqì zěnmeyàng?`, en: `How did you like Sydney's weather?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Girl`, zh: `悉尼的七月是冬天，虽然有点儿冷，但是很舒服。`, py: `Xīní de qīyuè shì dōngtiān, suīrán yǒudiǎnr lěng, dànshì hěn shūfu.`, en: `July in Sydney is winter; although it's a bit cold, it's very comfortable.` }
+        ],
+        dialogueQuiz: [
+          {
+            q: `澳力在澳大利亚学过多久中文？`,
+            py: `Àolì zài Àodàlìyà xué guo duōjiǔ Zhōngwén?`,
+            en: `How long did Ollie study Chinese in Australia?`,
+            opts: [
+              { zh: `两个星期`, py: `liǎng ge xīngqī`, en: `two weeks` },
+              { zh: `七个月`, py: `qī ge yuè`, en: `seven months` },
+              { zh: `一年`, py: `yī nián`, en: `one year` },
+              { zh: `两年`, py: `liǎng nián`, en: `two years` }
+            ],
+            ans: 2
+          },
+          {
+            q: `女孩七月去悉尼待了多久？`,
+            py: `Nǚhái qīyuè qù Xīní dāi le duōjiǔ?`,
+            en: `How long did the girl stay in Sydney in July?`,
+            opts: [
+              { zh: `一个星期`, py: `yī ge xīngqī`, en: `one week` },
+              { zh: `两个星期`, py: `liǎng ge xīngqī`, en: `two weeks` },
+              { zh: `一个月`, py: `yī ge yuè`, en: `one month` },
+              { zh: `一年`, py: `yī nián`, en: `one year` }
+            ],
+            ans: 1
+          },
+          {
+            q: `女孩觉得悉尼七月的天气怎么样？`,
+            py: `Nǚhái juéde Xīní qīyuè de tiānqì zěnmeyàng?`,
+            en: `What did the girl think of Sydney's weather in July?`,
+            opts: [
+              { zh: `非常热`, py: `fēicháng rè`, en: `very hot` },
+              { zh: `很冷，不舒服`, py: `hěn lěng, bù shūfu`, en: `very cold, uncomfortable` },
+              { zh: `虽然有点儿冷，但是很舒服`, py: `suīrán yǒudiǎnr lěng, dànshì hěn shūfu`, en: `a bit cold, yet comfortable` },
+              { zh: `很暖和`, py: `hěn nuǎnhuo`, en: `very warm` }
+            ],
+            ans: 2
+          }
+        ],
+        unscramble: [
+          {
+            pieces: [
+              { zh: `看奶奶`, py: `kàn nǎinai`, en: `to visit grandma` },
+              { zh: `我假期`, py: `wǒ jiàqī`, en: `during my holiday I` },
+              { zh: `加拿大多伦多`, py: `Jiānádà Duōlúnduō`, en: `Toronto, Canada` },
+              { zh: `去了`, py: `qù le`, en: `went to` }
+            ],
+            ans: `我假期去了加拿大多伦多看奶奶。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Wǒ jiàqī qù le Jiānádà Duōlúnduō kàn nǎinai.`,
+            en: `During my holiday I went to Toronto, Canada to visit my grandma.`
+          },
+          {
+            pieces: [
+              { zh: `和滑雪，`, py: `hé huáxuě,`, en: `and skied,` },
+              { zh: `我们在那儿`, py: `wǒmen zài nàr`, en: `we there` },
+              { zh: `还去了`, py: `hái qù le`, en: `and also went to` },
+              { zh: `爬山`, py: `páshān`, en: `hiked` },
+              { zh: `博物馆`, py: `bówùguǎn`, en: `the museum` }
+            ],
+            ans: `我们在那儿爬山和滑雪，还去了博物馆。`,
+            ansOrder: [1, 3, 0, 2, 4],
+            py: `Wǒmen zài nàr páshān hé huáxuě, hái qù le bówùguǎn.`,
+            en: `We hiked and skied there, and also went to the museum.`
+          },
+          {
+            pieces: [
+              { zh: `很漂亮，`, py: `hěn piàoliang,`, en: `was very pretty,` },
+              { zh: `很多照片`, py: `hěn duō zhàopiàn`, en: `many photos` },
+              { zh: `风景也`, py: `fēngjǐng yě`, en: `the scenery also` },
+              { zh: `我们拍了`, py: `wǒmen pāi le`, en: `we took` }
+            ],
+            ans: `风景也很漂亮，我们拍了很多照片。`,
+            ansOrder: [2, 0, 3, 1],
+            py: `Fēngjǐng yě hěn piàoliang, wǒmen pāi le hěn duō zhàopiàn.`,
+            en: `The scenery was also very pretty, and we took lots of photos.`
+          },
+          {
+            pieces: [
+              { zh: `很冷，`, py: `hěn lěng,`, en: `is very cold,` },
+              { zh: `虽然`, py: `suīrán`, en: `although` },
+              { zh: `非常好玩`, py: `fēicháng hǎowán`, en: `super fun` },
+              { zh: `但是`, py: `dànshì`, en: `but` },
+              { zh: `加拿大的天气`, py: `Jiānádà de tiānqì`, en: `Canada's weather` }
+            ],
+            ans: `虽然加拿大的天气很冷，但是非常好玩。`,
+            ansOrder: [1, 4, 0, 3, 2],
+            py: `Suīrán Jiānádà de tiānqì hěn lěng, dànshì fēicháng hǎowán.`,
+            en: `Although Canada's weather is cold, it is super fun.`
+          },
+          {
+            pieces: [
+              { zh: `和动物园，`, py: `hé dòngwùyuán,`, en: `and the zoo,` },
+              { zh: `中国城`, py: `Zhōngguóchéng`, en: `Chinatown` },
+              { zh: `我去了`, py: `wǒ qù le`, en: `I went to` },
+              { zh: `歌剧院`, py: `Gējùyuàn`, en: `the Opera House` },
+              { zh: `还去了`, py: `hái qù le`, en: `and also went to` }
+            ],
+            ans: `我去了歌剧院和动物园，还去了中国城。`,
+            ansOrder: [2, 3, 0, 4, 1],
+            py: `Wǒ qù le Gējùyuàn hé Dòngwùyuán, hái qù le Zhōngguóchéng.`,
+            en: `I went to the Opera House and the Zoo, and also went to Chinatown.`
+          }
+        ],
+        sentences: [
+          { w: `虽然……但是……`, py: `suīrán ... dànshì ...`, en: `although ... yet/but ...`, sample: `虽然冬天很冷，但是我很喜欢滑雪。`, samplePy: `Suīrán dōngtiān hěn lěng, dànshì wǒ hěn xǐhuan huáxuě.`, sampleEn: `Although winter is cold, I really like skiing.` },
+          { w: `过（去过／学过）`, py: `guo (qù guo / xué guo)`, en: `experiential particle (have been / studied)`, sample: `我去过北京，也去过上海。`, samplePy: `Wǒ qù guo Běijīng, yě qù guo Shànghǎi.`, sampleEn: `I have been to Beijing and have also been to Shanghai.` },
+          { w: `漂亮`, py: `piàoliang`, en: `beautiful / pretty`, sample: `蓝山的风景非常漂亮。`, samplePy: `Lánshān de fēngjǐng fēicháng piàoliang.`, sampleEn: `The scenery of the Blue Mountains is extremely beautiful.` },
+          { w: `多久`, py: `duōjiǔ`, en: `how long (duration)`, sample: `你在加拿大住过多久？`, samplePy: `Nǐ zài Jiānádà zhù guo duōjiǔ?`, sampleEn: `How long did you live in Canada?` },
+          { w: `舒服`, py: `shūfu`, en: `comfortable`, sample: `秋天的天气不冷也不热，非常舒服。`, samplePy: `Qiūtiān de tiānqì bù lěng yě bù rè, fēicháng shūfu.`, sampleEn: `Autumn weather is neither cold nor hot; it's very comfortable.` }
+        ]
+      },
+
+      4: {
+        num: 4,
+        title: `第 4 课：我周末想去中国城`,
+        py: `Dì 4 kè: Wǒ zhōumò xiǎng qù Zhōngguóchéng`,
+        en: `Lesson 4: I want to go to Chinatown this weekend`,
+        vocabQuiz: [
+          { w: `周末`, py: `zhōumò`, en: `weekend`, opts: [`zhōumò`, `zhóumò`, `zhǒumò`, `zhōumō`], ans: 0 },
+          { w: `华人`, py: `Huárén`, en: `Chinese people`, opts: [`Huārén`, `Huárén`, `Huǎrén`, `Huàrén`], ans: 1 },
+          { w: `文化`, py: `wénhuà`, en: `culture`, opts: [`wénhuā`, `wénhuá`, `wénhuǎ`, `wénhuà`], ans: 3 },
+          { w: `有意思`, py: `yǒuyìsi`, en: `interesting`, opts: [`yǒuyīsi`, `yóuyìsi`, `yǒuyìsi`, `yòuyìsi`], ans: 2 },
+          { w: `饮茶`, py: `yǐnchá`, en: `to have yum cha / dim sum`, opts: [`yīnchá`, `yínchá`, `yǐnchá`, `yìnchá`], ans: 2 },
+          { w: `参观`, py: `cānguān`, en: `to visit (a museum/site)`, opts: [`cānguān`, `cánguān`, `cǎnguān`, `cànguān`], ans: 0 },
+          { w: `电影院`, py: `diànyǐngyuàn`, en: `movie theater / cinema`, opts: [`diànyǐngyuǎn`, `diànyǐngyuàn`, `diànyīngyuàn`, `diányǐngyuàn`], ans: 1 },
+          { w: `网上`, py: `wǎngshàng`, en: `online`, opts: [`wāngshàng`, `wángshàng`, `wǎngshàng`, `wàngshàng`], ans: 2 },
+          { w: `排队`, py: `páiduì`, en: `to wait in line / queue`, opts: [`pāiduì`, `páiduì`, `pǎiduì`, `páiduī`], ans: 1 },
+          { w: `手机`, py: `shǒujī`, en: `mobile phone`, opts: [`shōujī`, `shóujī`, `shǒujī`, `shòujī`], ans: 2 }
+        ],
+        passage: [
+          { zh: `这个周末，我和朱丽亚想去中国城玩儿，中国城离市中心不远，我们要坐公交车去。`, py: `Zhège zhōumò, wǒ hé Zhūlìyà xiǎng qù Zhōngguóchéng wánr, Zhōngguóchéng lí shì zhōngxīn bù yuǎn, wǒmen yào zuò gōngjiāochē qù.`, en: `This weekend, Julia and I want to go to Chinatown to hang out; Chinatown isn't far from downtown, and we're going by bus.` },
+          { zh: `朱丽亚觉得华人的历史和文化很有意思，所以我们星期六早上先去饮茶，然后去参观华人博物馆。`, py: `Zhūlìyà juéde Huárén de lìshǐ hé wénhuà hěn yǒuyìsi, suǒyǐ wǒmen xīngqīliù zǎoshang xiān qù yǐnchá, ránhòu qù cānguān Huárén Bówùguǎn.`, en: `Julia thinks Chinese history and culture are very interesting, so on Saturday morning we'll go for yum cha first and then visit the Chinese Museum.` },
+          { zh: `博物馆离电影院很近，我们下午两点想去看电影。我会先在网上买票，所以不用排队。`, py: `Bówùguǎn lí diànyǐngyuàn hěn jìn, wǒmen xiàwǔ liǎng diǎn xiǎng qù kàn diànyǐng. Wǒ huì xiān zài wǎngshàng mǎi piào, suǒyǐ bùyòng páiduì.`, en: `The museum is close to the cinema; we want to see a movie at 2 p.m. I'll buy tickets online first so we won't have to queue.` }
+        ],
+        passageQuiz: [
+          {
+            q: `他们要怎么去中国城？`,
+            py: `Tāmen yào zěnme qù Zhōngguóchéng?`,
+            en: `How are they going to Chinatown?`,
+            opts: [
+              { zh: `开车`, py: `kāichē`, en: `drive` },
+              { zh: `坐火车`, py: `zuò huǒchē`, en: `by train` },
+              { zh: `坐公交车`, py: `zuò gōngjiāochē`, en: `by bus` },
+              { zh: `骑自行车`, py: `qí zìxíngchē`, en: `by bicycle` }
+            ],
+            ans: 2
+          },
+          {
+            q: `星期六早上他们打算先做什么？`,
+            py: `Xīngqīliù zǎoshang tāmen dǎsuàn xiān zuò shénme?`,
+            en: `What do they plan to do first on Saturday morning?`,
+            opts: [
+              { zh: `看电影`, py: `kàn diànyǐng`, en: `watch a movie` },
+              { zh: `饮茶`, py: `yǐnchá`, en: `have yum cha` },
+              { zh: `参观博物馆`, py: `cānguān bówùguǎn`, en: `visit a museum` },
+              { zh: `买票`, py: `mǎi piào`, en: `buy tickets` }
+            ],
+            ans: 1
+          },
+          {
+            q: `为什么他们看电影不用排队？`,
+            py: `Wèishénme tāmen kàn diànyǐng bùyòng páiduì?`,
+            en: `Why don't they have to wait in line for the movie?`,
+            opts: [
+              { zh: `因为电影院离博物馆很近`, py: `yīnwèi diànyǐngyuàn lí bówùguǎn hěn jìn`, en: `the cinema is near the museum` },
+              { zh: `因为下午两点人很少`, py: `yīnwèi xiàwǔ liǎng diǎn rén hěn shǎo`, en: `few people at 2 p.m.` },
+              { zh: `因为会先在网上买票`, py: `yīnwèi huì xiān zài wǎngshàng mǎi piào`, en: `buying tickets online first` },
+              { zh: `因为不用买票`, py: `yīnwèi bùyòng mǎi piào`, en: `no tickets needed` }
+            ],
+            ans: 2
+          }
+        ],
+        dialogue: [
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `朱丽亚，你去过中国城吗？`, py: `Zhūlìyà, nǐ qù guo Zhōngguóchéng ma?`, en: `Julia, have you been to Chinatown?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Julia`, zh: `我没去过。听说那儿有很多中国商店和饭馆。`, py: `Wǒ méi qù guo. Tīngshuō nàr yǒu hěn duō Zhōngguó shāngdiàn hé fànguǎn.`, en: `I haven't been. I hear there are many Chinese shops and restaurants there.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `这个周末，你有空吗？`, py: `Zhège zhōumò, nǐ yǒu kòng ma?`, en: `Are you free this weekend?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Julia`, zh: `我周末晚上会去我奶奶家吃饭。`, py: `Wǒ zhōumò wǎnshang huì qù wǒ nǎinai jiā chīfàn.`, en: `I will go to my grandma's house for dinner on weekend evenings.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `星期六早上我们一起去中国城，好不好？`, py: `Xīngqīliù zǎoshang wǒmen yīqǐ qù Zhōngguóchéng, hǎo bu hǎo?`, en: `How about we go to Chinatown together on Saturday morning?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Julia`, zh: `好啊！中国城离我奶奶家很近。`, py: `Hǎo a! Zhōngguóchéng lí wǒ nǎinai jiā hěn jìn.`, en: `Sure! Chinatown is very close to my grandma's house.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Boy`, zh: `太好了！你的电话号码是多少？`, py: `Tài hǎo le! Nǐ de diànhuà hàomǎ shì duōshao?`, en: `Great! What is your phone number?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Julia`, zh: `我的手机号码是六一五七九〇二四。`, py: `Wǒ de shǒujī hàomǎ shì liù yī wǔ qī jiǔ líng èr sì.`, en: `My mobile number is 6157-9024.` }
+        ],
+        dialogueQuiz: [
+          {
+            q: `朱丽亚以前去过中国城吗？`,
+            py: `Zhūlìyà yǐqián qù guo Zhōngguóchéng ma?`,
+            en: `Has Julia been to Chinatown before?`,
+            opts: [
+              { zh: `去过很多次`, py: `qù guo hěn duō cì`, en: `many times` },
+              { zh: `去过一次`, py: `qù guo yī cì`, en: `once` },
+              { zh: `没去过`, py: `méi qù guo`, en: `never been` },
+              { zh: `对话中没说`, py: `duìhuà zhōng méi shuō`, en: `not mentioned` }
+            ],
+            ans: 2
+          },
+          {
+            q: `朱丽亚周末晚上会做什么？`,
+            py: `Zhūlìyà zhōumò wǎnshang huì zuò shénme?`,
+            en: `What will Julia do on weekend evenings?`,
+            opts: [
+              { zh: `去中国城买东西`, py: `qù Zhōngguóchéng mǎi dōngxi`, en: `shop in Chinatown` },
+              { zh: `去奶奶家吃饭`, py: `qù nǎinai jiā chīfàn`, en: `eat at grandma's` },
+              { zh: `去博物馆`, py: `qù bówùguǎn`, en: `visit a museum` },
+              { zh: `在家看电影`, py: `zài jiā kàn diànyǐng`, en: `watch a movie at home` }
+            ],
+            ans: 1
+          },
+          {
+            q: `他们约好什么时候一起去中国城？`,
+            py: `Tāmen yuēhǎo shénme shíhou yīqǐ qù Zhōngguóchéng?`,
+            en: `When did they agree to go to Chinatown together?`,
+            opts: [
+              { zh: `星期五晚上`, py: `xīngqīwǔ wǎnshang`, en: `Friday evening` },
+              { zh: `星期六早上`, py: `xīngqīliù zǎoshang`, en: `Saturday morning` },
+              { zh: `星期六晚上`, py: `xīngqīliù wǎnshang`, en: `Saturday evening` },
+              { zh: `星期天早上`, py: `xīngqītiān zǎoshang`, en: `Sunday morning` }
+            ],
+            ans: 1
+          }
+        ],
+        unscramble: [
+          {
+            pieces: [
+              { zh: `不远，`, py: `bù yuǎn,`, en: `not far,` },
+              { zh: `我们要`, py: `wǒmen yào`, en: `we will` },
+              { zh: `中国城`, py: `Zhōngguóchéng`, en: `Chinatown` },
+              { zh: `坐公交车去`, py: `zuò gōngjiāochē qù`, en: `go by bus` },
+              { zh: `离市中心`, py: `lí shì zhōngxīn`, en: `from downtown` }
+            ],
+            ans: `中国城离市中心不远，我们要坐公交车去。`,
+            ansOrder: [2, 4, 0, 1, 3],
+            py: `Zhōngguóchéng lí shì zhōngxīn bù yuǎn, wǒmen yào zuò gōngjiāochē qù.`,
+            en: `Chinatown is not far from downtown; we will go there by bus.`
+          },
+          {
+            pieces: [
+              { zh: `博物馆`, py: `bówùguǎn`, en: `the museum` },
+              { zh: `先去饮茶，`, py: `xiān qù yǐnchá,`, en: `go for yum cha first,` },
+              { zh: `我们星期六早上`, py: `wǒmen xīngqīliù zǎoshang`, en: `on Saturday morning we` },
+              { zh: `然后去参观`, py: `ránhòu qù cānguān`, en: `then go visit` }
+            ],
+            ans: `我们星期六早上先去饮茶，然后去参观博物馆。`,
+            ansOrder: [2, 1, 3, 0],
+            py: `Wǒmen xīngqīliù zǎoshang xiān qù yǐnchá, ránhòu qù cānguān bówùguǎn.`,
+            en: `On Saturday morning we'll go for yum cha first, then visit the museum.`
+          },
+          {
+            pieces: [
+              { zh: `所以`, py: `suǒyǐ`, en: `so` },
+              { zh: `在网上买票，`, py: `zài wǎngshàng mǎi piào,`, en: `buy tickets online,` },
+              { zh: `我会先`, py: `wǒ huì xiān`, en: `I will first` },
+              { zh: `不用排队`, py: `bùyòng páiduì`, en: `no need to queue` }
+            ],
+            ans: `我会先在网上买票，所以不用排队。`,
+            ansOrder: [2, 1, 0, 3],
+            py: `Wǒ huì xiān zài wǎngshàng mǎi piào, suǒyǐ bùyòng páiduì.`,
+            en: `I will buy tickets online first, so there's no need to wait in line.`
+          },
+          {
+            pieces: [
+              { zh: `有很多`, py: `yǒu hěn duō`, en: `has many` },
+              { zh: `听说`, py: `tīngshuō`, en: `I heard` },
+              { zh: `和饭馆`, py: `hé fànguǎn`, en: `and restaurants` },
+              { zh: `那儿`, py: `nàr`, en: `there` },
+              { zh: `中国商店`, py: `Zhōngguó shāngdiàn`, en: `Chinese shops` }
+            ],
+            ans: `听说那儿有很多中国商店和饭馆。`,
+            ansOrder: [1, 3, 0, 4, 2],
+            py: `Tīngshuō nàr yǒu hěn duō Zhōngguó shāngdiàn hé fànguǎn.`,
+            en: `I heard there are many Chinese shops and restaurants there.`
+          },
+          {
+            pieces: [
+              { zh: `多少`, py: `duōshao`, en: `what` },
+              { zh: `你的`, py: `nǐ de`, en: `your` },
+              { zh: `是`, py: `shì`, en: `is` },
+              { zh: `电话号码`, py: `diànhuà hàomǎ`, en: `phone number` },
+              { zh: `？`, py: `?`, en: `?` }
+            ],
+            ans: `你的电话号码是多少？`,
+            ansOrder: [1, 3, 2, 0, 4],
+            py: `Nǐ de diànhuà hàomǎ shì duōshao?`,
+            en: `What is your phone number?`
+          }
+        ],
+        sentences: [
+          { w: `离……远／近`, py: `lí ... yuǎn / jìn`, en: `far from / close to ...`, sample: `我家离地铁站很近，走路只要五分钟。`, samplePy: `Wǒ jiā lí dìtiězhàn hěn jìn, zǒulù zhǐyào wǔ fēnzhōng.`, sampleEn: `My home is close to the subway station; it's only a 5-minute walk.` },
+          { w: `所以`, py: `suǒyǐ`, en: `so / therefore`, sample: `因为今天下雨，所以我们不去爬山了。`, samplePy: `Yīnwèi jīntiān xiàyǔ, suǒyǐ wǒmen bù qù páshān le.`, sampleEn: `Because it is raining today, we are not going hiking.` },
+          { w: `有意思`, py: `yǒuyìsi`, en: `interesting / fun`, sample: `这本书讲中国文化，非常有意思。`, samplePy: `Zhè běn shū jiǎng Zhōngguó wénhuà, fēicháng yǒuyìsi.`, sampleEn: `This book talks about Chinese culture; it is very interesting.` },
+          { w: `有空`, py: `yǒu kòng`, en: `to have free time`, sample: `你星期天下午有空吗？我们一起去看电影吧！`, samplePy: `Nǐ xīngqītiān xiàwǔ yǒu kòng ma? Wǒmen yīqǐ qù kàn diànyǐng ba!`, sampleEn: `Are you free on Sunday afternoon? Let's go see a movie together!` },
+          { w: `不用`, py: `bùyòng`, en: `don't need to`, sample: `坐公交车只要十分钟，不用开车。`, samplePy: `Zuò gōngjiāochē zhǐyào shí fēnzhōng, bùyòng kāichē.`, sampleEn: `It only takes 10 minutes by bus; no need to drive.` }
+        ]
+      },
+
+      5: {
+        num: 5,
+        title: `第 5 课：去书店怎么走？`,
+        py: `Dì 5 kè: Qù shūdiàn zěnme zǒu?`,
+        en: `Lesson 5: How do I get to the bookstore?`,
+        vocabQuiz: [
+          { w: `见面`, py: `jiànmiàn`, en: `to meet up`, opts: [`jiānmiàn`, `jiánmiàn`, `jiǎnmiàn`, `jiànmiàn`], ans: 3 },
+          { w: `右边`, py: `yòubiān`, en: `right side`, opts: [`yòubiān`, `yóubiān`, `yǒubiān`, `yōubiān`], ans: 0 },
+          { w: `对面`, py: `duìmiàn`, en: `opposite / across from`, opts: [`duīmiàn`, `duímiàn`, `duǐmiàn`, `duìmiàn`], ans: 3 },
+          { w: `里面`, py: `lǐmiàn`, en: `inside`, opts: [`līmiàn`, `límiàn`, `lǐmiàn`, `lìmiàn`], ans: 2 },
+          { w: `火车站`, py: `huǒchē zhàn`, en: `train station`, opts: [`huǒchē zhàn`, `huǒchē zhān`, `huǒchē zhán`, `huǒchē zhǎn`], ans: 0 },
+          { w: `大学`, py: `dàxué`, en: `university`, opts: [`dàxuē`, `dàxué`, `dàxuě`, `dàxuè`], ans: 1 },
+          { w: `左边`, py: `zuǒbiān`, en: `left side`, opts: [`zuōbiān`, `zuóbiān`, `zuǒbiān`, `zuòbiān`], ans: 2 },
+          { w: `旁边`, py: `pángbiān`, en: `beside / next to`, opts: [`pāngbiān`, `pángbiān`, `pǎngbiān`, `pàngbiān`], ans: 1 },
+          { w: `请问`, py: `qǐngwèn`, en: `excuse me, may I ask...`, opts: [`qīngwèn`, `qíngwèn`, `qǐngwèn`, `qìngwèn`], ans: 2 },
+          { w: `书店`, py: `shūdiàn`, en: `bookstore`, opts: [`shūdiàn`, `shúdiàn`, `shǔdiàn`, `shùdiàn`], ans: 0 }
+        ],
+        passage: [
+          { zh: `朱丽亚和小东一点半要在赛百味见面。赛百味在电影院的右边，麦当劳的对面。`, py: `Zhūlìyà hé Xiǎodōng yī diǎn bàn yào zài Sàibǎiwèi jiànmiàn. Sàibǎiwèi zài diànyǐngyuàn de yòubiān, Màidāngláo de duìmiàn.`, en: `Julia and Xiaodong are meeting at Subway at 1:30. Subway is to the right of the cinema, opposite McDonald's.` },
+          { zh: `朱丽亚一点到了赛百味，她在里面一边喝可乐，一边等小东。`, py: `Zhūlìyà yī diǎn dào le Sàibǎiwèi, tā zài lǐmiàn yībiān hē kělè, yībiān děng Xiǎodōng.`, en: `Julia arrived at Subway at 1:00; she drank cola inside while waiting for Xiaodong.` },
+          { zh: `小东一点半打电话给朱丽亚，他说他到火车站了。火车站在大学的左边，公园的旁边。`, py: `Xiǎodōng yī diǎn bàn dǎ diànhuà gěi Zhūlìyà, tā shuō tā dào huǒchēzhàn le. Huǒchēzhàn zài dàxué de zuǒbiān, gōngyuán de pángbiān.`, en: `Xiaodong called Julia at 1:30 and said he had reached the train station. The train station is to the left of the university, next to the park.` },
+          { zh: `小东三点到了赛百味。“太晚了，我回家看电视吧！”朱丽亚说。`, py: `Xiǎodōng sān diǎn dào le Sàibǎiwèi. "Tài wǎn le, wǒ huíjiā kàn diànshì ba!" Zhūlìyà shuō.`, en: `Xiaodong arrived at Subway at 3:00. "It's too late, I'm going home to watch TV!" Julia said.` }
+        ],
+        passageQuiz: [
+          {
+            q: `赛百味在哪里？`,
+            py: `Sàibǎiwèi zài nǎlǐ?`,
+            en: `Where is Subway?`,
+            opts: [
+              { zh: `电影院的左边`, py: `diànyǐngyuàn de zuǒbiān`, en: `to the left of the cinema` },
+              { zh: `麦当劳的旁边`, py: `Màidāngláo de pángbiān`, en: `next to McDonald's` },
+              { zh: `电影院的右边，麦当劳的对面`, py: `diànyǐngyuàn de yòubiān, Màidāngláo de duìmiàn`, en: `right of the cinema, opposite McDonald's` },
+              { zh: `大学的左边`, py: `dàxué de zuǒbiān`, en: `to the left of the university` }
+            ],
+            ans: 2
+          },
+          {
+            q: `朱丽亚在赛百味里面做什么？`,
+            py: `Zhūlìyà zài Sàibǎiwèi lǐmiàn zuò shénme?`,
+            en: `What did Julia do inside Subway?`,
+            opts: [
+              { zh: `一边看电视，一边喝可乐`, py: `yībiān kàn diànshì, yībiān hē kělè`, en: `watch TV while drinking cola` },
+              { zh: `一边喝可乐，一边等小东`, py: `yībiān hē kělè, yībiān děng Xiǎodōng`, en: `drink cola while waiting for Xiaodong` },
+              { zh: `一边吃饭，一边打电话`, py: `yībiān chīfàn, yībiān dǎ diànhuà`, en: `eat while calling` },
+              { zh: `一边看书，一边等小东`, py: `yībiān kànshū, yībiān děng Xiǎodōng`, en: `read while waiting` }
+            ],
+            ans: 1
+          },
+          {
+            q: `小东几点到了赛百味？`,
+            py: `Xiǎodōng jǐ diǎn dào le Sàibǎiwèi?`,
+            en: `What time did Xiaodong arrive at Subway?`,
+            opts: [
+              { zh: `一点`, py: `yī diǎn`, en: `1:00` },
+              { zh: `一点半`, py: `yī diǎn bàn`, en: `1:30` },
+              { zh: `两点`, py: `liǎng diǎn`, en: `2:00` },
+              { zh: `三点`, py: `sān diǎn`, en: `3:00` }
+            ],
+            ans: 3
+          }
+        ],
+        dialogue: [
+          { sp: `男`, spPy: `Nán`, spEn: `Man`, zh: `请问，赛百味在哪儿？`, py: `Qǐngwèn, Sàibǎiwèi zài nǎr?`, en: `Excuse me, where is Subway?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Woman`, zh: `赛百味在书店的旁边。`, py: `Sàibǎiwèi zài shūdiàn de pángbiān.`, en: `Subway is next to the bookstore.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Man`, zh: `请问，去书店怎么走？`, py: `Qǐngwèn, qù shūdiàn zěnme zǒu?`, en: `Excuse me, how do I get to the bookstore?` },
+          { sp: `女`, spPy: `Nǚ`, spEn: `Woman`, zh: `往前走，过了大学，书店在大学的后面。`, py: `Wǎng qián zǒu, guò le dàxué, shūdiàn zài dàxué de hòumiàn.`, en: `Go straight ahead, pass the university, and the bookstore is behind the university.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Man`, zh: `请问，去书店怎么走？`, py: `Qǐngwèn, qù shūdiàn zěnme zǒu?`, en: `Excuse me, how do I get to the bookstore?` },
+          { sp: `男2`, spPy: `Nán 2`, spEn: `Man 2`, zh: `这里是小学，你先往前走，再往左转，书店在前面。`, py: `Zhèlǐ shì xiǎoxué, nǐ xiān wǎng qián zǒu, zài wǎng zuǒ zhuǎn, shūdiàn zài qiánmiàn.`, en: `This is the primary school; go forward first, then turn left, and the bookstore is ahead.` }
+        ],
+        dialogueQuiz: [
+          {
+            q: `赛百味在书店的哪里？`,
+            py: `Sàibǎiwèi zài shūdiàn de nǎlǐ?`,
+            en: `Where is Subway relative to the bookstore?`,
+            opts: [
+              { zh: `对面`, py: `duìmiàn`, en: `opposite` },
+              { zh: `旁边`, py: `pángbiān`, en: `next to` },
+              { zh: `后面`, py: `hòumiàn`, en: `behind` },
+              { zh: `左边`, py: `zuǒbiān`, en: `to the left` }
+            ],
+            ans: 1
+          },
+          {
+            q: `从大学那边走去书店，书店在大学的哪一边？`,
+            py: `Cóng dàxué nàbiān zǒu qù shūdiàn, shūdiàn zài dàxué de nǎ yībiān?`,
+            en: `Walking from the university, which side of the university is the bookstore on?`,
+            opts: [
+              { zh: `前面`, py: `qiánmiàn`, en: `in front` },
+              { zh: `后面`, py: `hòumiàn`, en: `behind` },
+              { zh: `左边`, py: `zuǒbiān`, en: `left` },
+              { zh: `右边`, py: `yòubiān`, en: `right` }
+            ],
+            ans: 1
+          },
+          {
+            q: `从小学出发去书店怎么走？`,
+            py: `Cóng xiǎoxué chūfā qù shūdiàn zěnme zǒu?`,
+            en: `How do you get to the bookstore starting from the primary school?`,
+            opts: [
+              { zh: `先往左转，再往前走`, py: `xiān wǎng zuǒ zhuǎn, zài wǎng qián zǒu`, en: `turn left first, then go straight` },
+              { zh: `往后走，过了大学`, py: `wǎng hòu zǒu, guò le dàxué`, en: `walk backward, pass the university` },
+              { zh: `先往前走，再往左转，书店在前面`, py: `xiān wǎng qián zǒu, zài wǎng zuǒ zhuǎn, shūdiàn zài qiánmiàn`, en: `go straight first, then turn left, ahead` },
+              { zh: `先往右转，再往前走`, py: `xiān wǎng yòu zhuǎn, zài wǎng qián zǒu`, en: `turn right first, then go straight` }
+            ],
+            ans: 2
+          }
+        ],
+        unscramble: [
+          {
+            pieces: [
+              { zh: `麦当劳的对面`, py: `Màidāngláo de duìmiàn`, en: `opposite McDonald's` },
+              { zh: `赛百味`, py: `Sàibǎiwèi`, en: `Subway` },
+              { zh: `右边，`, py: `yòubiān,`, en: `right side,` },
+              { zh: `在电影院的`, py: `zài diànyǐngyuàn de`, en: `is at the cinema's` }
+            ],
+            ans: `赛百味在电影院的右边，麦当劳的对面。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Sàibǎiwèi zài diànyǐngyuàn de yòubiān, Màidāngláo de duìmiàn.`,
+            en: `Subway is to the right of the cinema, opposite McDonald's.`
+          },
+          {
+            pieces: [
+              { zh: `一边喝可乐，`, py: `yībiān hē kělè,`, en: `drinking cola,` },
+              { zh: `她在里面`, py: `tā zài lǐmiàn`, en: `inside she` },
+              { zh: `等小东`, py: `děng Xiǎodōng`, en: `waited for Xiaodong` },
+              { zh: `一边`, py: `yībiān`, en: `while` }
+            ],
+            ans: `她在里面一边喝可乐，一边等小东。`,
+            ansOrder: [1, 0, 3, 2],
+            py: `Tā zài lǐmiàn yībiān hē kělè, yībiān děng Xiǎodōng.`,
+            en: `Inside, she drank cola while waiting for Xiaodong.`
+          },
+          {
+            pieces: [
+              { zh: `大学的左边，`, py: `dàxué de zuǒbiān,`, en: `the left of the university,` },
+              { zh: `公园的旁边`, py: `gōngyuán de pángbiān`, en: `next to the park` },
+              { zh: `火车站在`, py: `huǒchēzhàn zài`, en: `the train station is at` }
+            ],
+            ans: `火车站在大学的左边，公园的旁边。`,
+            ansOrder: [2, 0, 1],
+            py: `Huǒchēzhàn zài dàxué de zuǒbiān, gōngyuán de pángbiān.`,
+            en: `The train station is to the left of the university, next to the park.`
+          },
+          {
+            pieces: [
+              { zh: `怎么走`, py: `zěnme zǒu`, en: `how to get` },
+              { zh: `请问，`, py: `qǐngwèn,`, en: `excuse me,` },
+              { zh: `书店`, py: `shūdiàn`, en: `the bookstore` },
+              { zh: `去`, py: `qù`, en: `to` },
+              { zh: `？`, py: `?`, en: `?` }
+            ],
+            ans: `请问，去书店怎么走？`,
+            ansOrder: [1, 3, 2, 0, 4],
+            py: `Qǐngwèn, qù shūdiàn zěnme zǒu?`,
+            en: `Excuse me, how do I get to the bookstore?`
+          },
+          {
+            pieces: [
+              { zh: `再往左转，`, py: `zài wǎng zuǒ zhuǎn,`, en: `then turn left,` },
+              { zh: `你先往前走，`, py: `nǐ xiān wǎng qián zǒu,`, en: `you walk straight first,` },
+              { zh: `在前面`, py: `zài qiánmiàn`, en: `is ahead` },
+              { zh: `书店`, py: `shūdiàn`, en: `the bookstore` }
+            ],
+            ans: `你先往前走，再往左转，书店在前面。`,
+            ansOrder: [1, 0, 3, 2],
+            py: `Nǐ xiān wǎng qián zǒu, zài wǎng zuǒ zhuǎn, shūdiàn zài qiánmiàn.`,
+            en: `Walk straight first, then turn left; the bookstore is ahead.`
+          }
+        ],
+        sentences: [
+          { w: `一边……一边……`, py: `yībiān ... yībiān ...`, en: `doing two things at the same time`, sample: `哥哥喜欢一边听音乐，一边做作业。`, samplePy: `Gēge xǐhuan yībiān tīng yīnyuè, yībiān zuò zuòyè.`, sampleEn: `My older brother likes listening to music while doing homework.` },
+          { w: `旁边`, py: `pángbiān`, en: `next to / beside`, sample: `中国城地铁站的旁边有一家书店。`, samplePy: `Zhōngguóchéng dìtiězhàn de pángbiān yǒu yī jiā shūdiàn.`, sampleEn: `There is a bookstore next to Chinatown subway station.` },
+          { w: `对面`, py: `duìmiàn`, en: `across from / opposite`, sample: `博物馆的对面是一个漂亮的公园。`, samplePy: `Bówùguǎn de duìmiàn shì yī ge piàoliang de gōngyuán.`, sampleEn: `Across from the museum is a beautiful park.` },
+          { w: `往……走／转`, py: `wǎng ... zǒu / zhuǎn`, en: `walk / turn toward ...`, sample: `过了火车站以后往右转，就到大学了。`, samplePy: `Guò le huǒchēzhàn yǐhòu wǎng yòu zhuǎn, jiù dào dàxué le.`, sampleEn: `After passing the train station, turn right and you'll arrive at the university.` },
+          { w: `先……再……`, py: `xiān ... zài ...`, en: `first ... then ...`, sample: `我们今天先去书店买书，再去饭馆吃饭。`, samplePy: `Wǒmen jīntiān xiān qù shūdiàn mǎi shū, zài qù fànguǎn chīfàn.`, sampleEn: `Today we'll go to the bookstore to buy books first, then go eat at a restaurant.` }
+        ]
+      },
+
+      6: {
+        num: 6,
+        title: `第 6 课：去饭馆吃饭`,
+        py: `Dì 6 kè: Qù fànguǎn chīfàn`,
+        en: `Lesson 6: Going to a restaurant to eat`,
+        vocabQuiz: [
+          { w: `做饭`, py: `zuòfàn`, en: `to cook a meal`, opts: [`zuōfàn`, `zuófàn`, `zuǒfàn`, `zuòfàn`], ans: 3 },
+          { w: `服务`, py: `fúwù`, en: `service`, opts: [`fūwù`, `fúwù`, `fǔwù`, `fùwù`], ans: 1 },
+          { w: `套餐`, py: `tàocān`, en: `set meal / combo`, opts: [`tāocān`, `táocān`, `tǎocān`, `tàocān`], ans: 3 },
+          { w: `便宜`, py: `piányi`, en: `cheap / inexpensive`, opts: [`piányi`, `piānyi`, `piǎnyi`, `piànyi`], ans: 0 },
+          { w: `土豆`, py: `tǔdòu`, en: `potato`, opts: [`tūdòu`, `túdòu`, `tǔdòu`, `tùdòu`], ans: 2 },
+          { w: `青菜`, py: `qīngcài`, en: `green vegetables`, opts: [`qīngcài`, `qíngcài`, `qǐngcài`, `qìngcài`], ans: 0 },
+          { w: `豆腐`, py: `dòufu`, en: `tofu`, opts: [`dōufu`, `dóufu`, `dǒufu`, `dòufu`], ans: 3 },
+          { w: `味道`, py: `wèidào`, en: `taste / flavor`, opts: [`wēidào`, `wéidào`, `wěidào`, `wèidào`], ans: 3 },
+          { w: `西红柿`, py: `xīhóngshì`, en: `tomato`, opts: [`xīhōngshì`, `xīhóngshì`, `xīhǒngshì`, `xīhòngshì`], ans: 1 },
+          { w: `筷子`, py: `kuàizi`, en: `chopsticks`, opts: [`kuāizi`, `kuáizi`, `kuǎizi`, `kuàizi`], ans: 3 }
+        ],
+        passage: [
+          { zh: `昨天晚上，妈妈不想做饭。爸爸带我们去了电影院右边的一家饭馆吃晚饭。`, py: `Zuótiān wǎnshang, māma bù xiǎng zuòfàn. Bàba dài wǒmen qù le diànyǐngyuàn yòubiān de yī jiā fànguǎn chī wǎnfàn.`, en: `Last night, Mom didn't want to cook. Dad took us to a restaurant to the right of the cinema for dinner.` },
+          { zh: `这家饭馆虽然有点儿小，但是服务非常好。`, py: `Zhè jiā fànguǎn suīrán yǒudiǎnr xiǎo, dànshì fúwù fēicháng hǎo.`, en: `Although this restaurant is a bit small, the service is very good.` },
+          { zh: `我们点了三个套餐。我觉得这家饭馆的菜又便宜又好吃。`, py: `Wǒmen diǎn le sān ge tàocān. Wǒ juéde zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.`, en: `We ordered three set meals. I think this restaurant's food is both cheap and delicious.` }
+        ],
+        passageQuiz: [
+          {
+            q: `昨天晚上他们为什么去饭馆吃晚饭？`,
+            py: `Zuótiān wǎnshang tāmen wèishénme qù fànguǎn chī wǎnfàn?`,
+            en: `Why did they go to a restaurant for dinner last night?`,
+            opts: [
+              { zh: `因为爸爸过生日`, py: `yīnwèi bàba guò shēngrì`, en: `Dad's birthday` },
+              { zh: `因为妈妈不想做饭`, py: `yīnwèi māma bù xiǎng zuòfàn`, en: `Mom didn't want to cook` },
+              { zh: `因为家里没有菜`, py: `yīnwèi jiālǐ méiyǒu cài`, en: `no food at home` },
+              { zh: `因为他们去看电影`, py: `yīnwèi tāmen qù kàn diànyǐng`, en: `going to see a movie` }
+            ],
+            ans: 1
+          },
+          {
+            q: `这家饭馆在哪里？`,
+            py: `Zhè jiā fànguǎn zài nǎlǐ?`,
+            en: `Where is this restaurant?`,
+            opts: [
+              { zh: `电影院的左边`, py: `diànyǐngyuàn de zuǒbiān`, en: `left of the cinema` },
+              { zh: `电影院的对面`, py: `diànyǐngyuàn de duìmiàn`, en: `opposite the cinema` },
+              { zh: `电影院的右边`, py: `diànyǐngyuàn de yòubiān`, en: `right of the cinema` },
+              { zh: `书店的旁边`, py: `shūdiàn de pángbiān`, en: `next to the bookstore` }
+            ],
+            ans: 2
+          },
+          {
+            q: `“我”觉得这家饭馆怎么样？`,
+            py: `"Wǒ" juéde zhè jiā fànguǎn zěnmeyàng?`,
+            en: `What does "I" think of this restaurant?`,
+            opts: [
+              { zh: `很大，但是服务不好`, py: `hěn dà, dànshì fúwù bù hǎo`, en: `big, bad service` },
+              { zh: `有点儿小，但是服务非常好，菜又便宜又好吃`, py: `yǒudiǎnr xiǎo, dànshì fúwù fēicháng hǎo, cài yòu piányi yòu hǎochī`, en: `small, great service, cheap & delicious` },
+              { zh: `菜很贵，不好吃`, py: `cài hěn guì, bù hǎochī`, en: `expensive, not tasty` },
+              { zh: `服务员很慢`, py: `fúwùyuán hěn màn`, en: `waiters are slow` }
+            ],
+            ans: 1
+          }
+        ],
+        dialogue: [
+          { sp: `女1`, spPy: `Nǚ 1`, spEn: `Woman 1`, zh: `服务员，我要两盘炒面。`, py: `Fúwùyuán, wǒ yào liǎng pán chǎomiàn.`, en: `Waiter, I'd like two plates of fried noodles.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Waiter`, zh: `好的，你们还想点什么？`, py: `Hǎo de, nǐmen hái xiǎng diǎn shénme?`, en: `Okay, what else would you like to order?` },
+          { sp: `女2`, spPy: `Nǚ 2`, spEn: `Woman 2`, zh: `鱼香茄子有鱼吗？`, py: `Yúxiāng qiézi yǒu yú ma?`, en: `Does fish-fragrant eggplant have fish in it?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Waiter`, zh: `鱼香茄子是炒茄子，但是有鱼的味道。`, py: `Yúxiāng qiézi shì chǎo qiézi, dànshì yǒu yú de wèidào.`, en: `Fish-fragrant eggplant is stir-fried eggplant, but with a fish-style seasoning flavor.` },
+          { sp: `女2`, spPy: `Nǚ 2`, spEn: `Woman 2`, zh: `我要尝尝这个菜。`, py: `Wǒ yào chángchang zhège cài.`, en: `I'd like to try this dish.` },
+          { sp: `女1`, spPy: `Nǚ 1`, spEn: `Woman 1`, zh: `你们有没有不辣的菜？`, py: `Nǐmen yǒu méiyǒu bù là de cài?`, en: `Do you have any non-spicy dishes?` },
+          { sp: `男`, spPy: `Nán`, spEn: `Waiter`, zh: `鸡蛋炒西红柿又酸又甜，一点儿也不辣。`, py: `Jīdàn chǎo xīhóngshì yòu suān yòu tián, yīdiǎnr yě bù là.`, en: `Stir-fried eggs with tomato is both sour and sweet, not spicy at all.` },
+          { sp: `女1`, spPy: `Nǚ 1`, spEn: `Woman 1`, zh: `好啊！我们要一盘，还要一大碗豆腐汤。`, py: `Hǎo a! Wǒmen yào yī pán, hái yào yī dà wǎn dòufu tāng.`, en: `Great! We'll have one plate, plus a large bowl of tofu soup.` },
+          { sp: `女2`, spPy: `Nǚ 2`, spEn: `Woman 2`, zh: `请帮我拿刀叉，我不会用筷子。`, py: `Qǐng bāng wǒ ná dāochā, wǒ bù huì yòng kuàizi.`, en: `Please bring me a knife and fork; I don't know how to use chopsticks.` },
+          { sp: `男`, spPy: `Nán`, spEn: `Waiter`, zh: `好的，没问题。`, py: `Hǎo de, méi wèntí.`, en: `Sure, no problem.` }
+        ],
+        dialogueQuiz: [
+          {
+            q: `“鱼香茄子”里面有鱼吗？`,
+            py: `"Yúxiāng qiézi" lǐmiàn yǒu yú ma?`,
+            en: `Is there fish inside "fish-fragrant eggplant"?`,
+            opts: [
+              { zh: `有很多鱼`, py: `yǒu hěn duō yú`, en: `lots of fish` },
+              { zh: `有一点儿鱼`, py: `yǒu yīdiǎnr yú`, en: `a little fish` },
+              { zh: `没有鱼，是炒茄子但有鱼的味道`, py: `méiyǒu yú, shì chǎo qiézi dàn yǒu yú de wèidào`, en: `no fish; stir-fried eggplant with fish flavor` },
+              { zh: `是鱼汤`, py: `shì yútāng`, en: `it's fish soup` }
+            ],
+            ans: 2
+          },
+          {
+            q: `哪个菜一点儿也不辣？`,
+            py: `Nǎge cài yīdiǎnr yě bù là?`,
+            en: `Which dish is not spicy at all?`,
+            opts: [
+              { zh: `鱼香茄子`, py: `yúxiāng qiézi`, en: `fish-fragrant eggplant` },
+              { zh: `鸡蛋炒西红柿`, py: `jīdàn chǎo xīhóngshì`, en: `stir-fried eggs with tomato` },
+              { zh: `炒面`, py: `chǎomiàn`, en: `fried noodles` },
+              { zh: `豆腐汤`, py: `dòufu tāng`, en: `tofu soup` }
+            ],
+            ans: 1
+          },
+          {
+            q: `为什么女2请服务员拿刀叉？`,
+            py: `Wèishénme nǚ 2 qǐng fúwùyuán ná dāochā?`,
+            en: `Why did Woman 2 ask the waiter for a knife and fork?`,
+            opts: [
+              { zh: `因为她喜欢用刀叉`, py: `yīnwèi tā xǐhuan yòng dāochā`, en: `she prefers knife and fork` },
+              { zh: `因为饭馆没有筷子`, py: `yīnwèi fànguǎn méiyǒu kuàizi`, en: `no chopsticks at the restaurant` },
+              { zh: `因为她不会用筷子`, py: `yīnwèi tā bù huì yòng kuàizi`, en: `she doesn't know how to use chopsticks` },
+              { zh: `因为刀叉比较方便`, py: `yīnwèi dāochā bǐjiào fāngbiàn`, en: `knife and fork are more convenient` }
+            ],
+            ans: 2
+          }
+        ],
+        unscramble: [
+          {
+            pieces: [
+              { zh: `吃晚饭`, py: `chī wǎnfàn`, en: `to eat dinner` },
+              { zh: `爸爸带我们去了`, py: `bàba dài wǒmen qù le`, en: `Dad took us to` },
+              { zh: `的一家饭馆`, py: `de yī jiā fànguǎn`, en: `a restaurant` },
+              { zh: `电影院右边`, py: `diànyǐngyuàn yòubiān`, en: `to the right of the cinema` }
+            ],
+            ans: `爸爸带我们去了电影院右边的一家饭馆吃晚饭。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Bàba dài wǒmen qù le diànyǐngyuàn yòubiān de yī jiā fànguǎn chī wǎnfàn.`,
+            en: `Dad took us to a restaurant to the right of the cinema for dinner.`
+          },
+          {
+            pieces: [
+              { zh: `又便宜`, py: `yòu piányi`, en: `both cheap` },
+              { zh: `我觉得`, py: `wǒ juéde`, en: `I think` },
+              { zh: `又好吃`, py: `yòu hǎochī`, en: `and delicious` },
+              { zh: `这家饭馆的菜`, py: `zhè jiā fànguǎn de cài`, en: `this restaurant's dishes` }
+            ],
+            ans: `我觉得这家饭馆的菜又便宜又好吃。`,
+            ansOrder: [1, 3, 0, 2],
+            py: `Wǒ juéde zhè jiā fànguǎn de cài yòu piányi yòu hǎochī.`,
+            en: `I think this restaurant's food is both inexpensive and delicious.`
+          },
+          {
+            pieces: [
+              { zh: `两盘炒面`, py: `liǎng pán chǎomiàn`, en: `two plates of fried noodles` },
+              { zh: `服务员，`, py: `fúwùyuán,`, en: `waiter,` },
+              { zh: `我要`, py: `wǒ yào`, en: `I want` }
+            ],
+            ans: `服务员，我要两盘炒面。`,
+            ansOrder: [1, 2, 0],
+            py: `Fúwùyuán, wǒ yào liǎng pán chǎomiàn.`,
+            en: `Waiter, I'd like two plates of fried noodles.`
+          },
+          {
+            pieces: [
+              { zh: `一点儿也不辣`, py: `yīdiǎnr yě bù là`, en: `not spicy at all` },
+              { zh: `鸡蛋炒西红柿`, py: `jīdàn chǎo xīhóngshì`, en: `stir-fried eggs with tomato` },
+              { zh: `又酸又甜，`, py: `yòu suān yòu tián,`, en: `both sour and sweet,` }
+            ],
+            ans: `鸡蛋炒西红柿又酸又甜，一点儿也不辣。`,
+            ansOrder: [1, 2, 0],
+            py: `Jīdàn chǎo xīhóngshì yòu suān yòu tián, yīdiǎnr yě bù là.`,
+            en: `Stir-fried eggs with tomato is sweet and sour, not spicy at all.`
+          },
+          {
+            pieces: [
+              { zh: `用筷子`, py: `yòng kuàizi`, en: `use chopsticks` },
+              { zh: `请帮我`, py: `qǐng bāng wǒ`, en: `please help me` },
+              { zh: `我不会`, py: `wǒ bù huì`, en: `I can't` },
+              { zh: `拿刀叉，`, py: `ná dāochā,`, en: `get a knife and fork,` }
+            ],
+            ans: `请帮我拿刀叉，我不会用筷子。`,
+            ansOrder: [1, 3, 2, 0],
+            py: `Qǐng bāng wǒ ná dāochā, wǒ bù huì yòng kuàizi.`,
+            en: `Please get me a knife and fork; I don't know how to use chopsticks.`
+          }
+        ],
+        sentences: [
+          { w: `又……又……`, py: `yòu ... yòu ...`, en: `both ... and ...`, sample: `妈妈做的青菜豆腐汤又健康又好喝。`, samplePy: `Māma zuò de qīngcài dòufu tāng yòu jiànkāng yòu hǎohē.`, sampleEn: `The vegetable tofu soup Mom makes is both healthy and tasty.` },
+          { w: `一点儿也不……`, py: `yīdiǎnr yě bù ...`, en: `not ... at all`, sample: `今天的作业一点儿也不难。`, samplePy: `Jīntiān de zuòyè yīdiǎnr yě bù nán.`, sampleEn: `Today's homework is not difficult at all.` },
+          { w: `便宜`, py: `piányi`, en: `cheap / inexpensive`, sample: `这家店的套餐很便宜，只要十块钱。`, samplePy: `Zhè jiā diàn de tàocān hěn piányi, zhǐyào shí kuài qián.`, sampleEn: `This shop's set meal is very cheap; it's only ten dollars.` },
+          { w: `尝尝`, py: `chángchang`, en: `to have a taste / try`, sample: `中国城的点心很有名，我想去尝尝。`, samplePy: `Zhōngguóchéng de diǎnxīn hěn yǒumíng, wǒ xiǎng qù chángchang.`, sampleEn: `Chinatown's dim sum is very famous; I want to go try it.` },
+          { w: `帮`, py: `bāng`, en: `to help`, sample: `请问，你能帮我拿一双筷子吗？`, samplePy: `Qǐngwèn, nǐ néng bāng wǒ ná yī shuāng kuàizi ma?`, sampleEn: `Excuse me, could you help me get a pair of chopsticks?` }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // 17-WEEK SCHEDULE: Jan 4 to Apr 29 (covers all 18 parts across Lessons 1–6)
+    // =========================================================================
+    const WEEKS = [
+      { id: `w01`, weekNum: 1, dateRange: `1月4日 – 1月10日`, lesson: 1, parts: [1], label: `第1课 · 第一周`, sub: `看字选拼音 (10题) ＋ 课文阅读测验 (3题)`, en: `Lesson 1 Week 1: Pinyin Quiz & Passage Reading` },
+      { id: `w02`, weekNum: 2, dateRange: `1月11日 – 1月17日`, lesson: 1, parts: [2], label: `第1课 · 第二周`, sub: `对话阅读测验 (3题) ＋ 句子重组 (5题)`, en: `Lesson 1 Week 2: Dialogue Quiz & Unscramble` },
+      { id: `w03`, weekNum: 3, dateRange: `1月18日 – 1月24日`, lesson: 1, parts: [3], label: `第1课 · 第三周`, sub: `生词造句 (5题)`, en: `Lesson 1 Week 3: Sentence Writing` },
+
+      { id: `w04`, weekNum: 4, dateRange: `1月25日 – 1月31日`, lesson: 2, parts: [1], label: `第2课 · 第一周`, sub: `看字选拼音 (10题) ＋ 课文阅读测验 (3题)`, en: `Lesson 2 Week 1: Pinyin Quiz & Passage Reading` },
+      { id: `w05`, weekNum: 5, dateRange: `2月1日 – 2月7日`, lesson: 2, parts: [2], label: `第2课 · 第二周`, sub: `对话阅读测验 (3题) ＋ 句子重组 (5题)`, en: `Lesson 2 Week 2: Dialogue Quiz & Unscramble` },
+      { id: `w06`, weekNum: 6, dateRange: `2月8日 – 2月14日`, lesson: 2, parts: [3], label: `第2课 · 第三周`, sub: `生词造句 (5题)`, en: `Lesson 2 Week 3: Sentence Writing` },
+
+      { id: `w07`, weekNum: 7, dateRange: `2月15日 – 2月21日`, lesson: 3, parts: [1], label: `第3课 · 第一周`, sub: `看字选拼音 (10题) ＋ 课文阅读测验 (3题)`, en: `Lesson 3 Week 1: Pinyin Quiz & Passage Reading` },
+      { id: `w08`, weekNum: 8, dateRange: `2月22日 – 2月28日`, lesson: 3, parts: [2], label: `第3课 · 第二周`, sub: `对话阅读测验 (3题) ＋ 句子重组 (5题)`, en: `Lesson 3 Week 2: Dialogue Quiz & Unscramble` },
+      { id: `w09`, weekNum: 9, dateRange: `3月1日 – 3月7日`, lesson: 3, parts: [3], label: `第3课 · 第三周`, sub: `生词造句 (5题)`, en: `Lesson 3 Week 3: Sentence Writing` },
+
+      { id: `w10`, weekNum: 10, dateRange: `3月8日 – 3月14日`, lesson: 4, parts: [1], label: `第4课 · 第一周`, sub: `看字选拼音 (10题) ＋ 课文阅读测验 (3题)`, en: `Lesson 4 Week 1: Pinyin Quiz & Passage Reading` },
+      { id: `w11`, weekNum: 11, dateRange: `3月15日 – 3月21日`, lesson: 4, parts: [2], label: `第4课 · 第二周`, sub: `对话阅读测验 (3题) ＋ 句子重组 (5题)`, en: `Lesson 4 Week 2: Dialogue Quiz & Unscramble` },
+      { id: `w12`, weekNum: 12, dateRange: `3月22日 – 3月28日`, lesson: 4, parts: [3], label: `第4课 · 第三周`, sub: `生词造句 (5题)`, en: `Lesson 4 Week 3: Sentence Writing` },
+
+      { id: `w13`, weekNum: 13, dateRange: `3月29日 – 4月4日`, lesson: 5, parts: [1], label: `第5课 · 第一周`, sub: `看字选拼音 (10题) ＋ 课文阅读测验 (3题)`, en: `Lesson 5 Week 1: Pinyin Quiz & Passage Reading` },
+      { id: `w14`, weekNum: 14, dateRange: `4月5日 – 4月11日`, lesson: 5, parts: [2], label: `第5课 · 第二周`, sub: `对话阅读测验 (3题) ＋ 句子重组 (5题)`, en: `Lesson 5 Week 2: Dialogue Quiz & Unscramble` },
+      { id: `w15`, weekNum: 15, dateRange: `4月12日 – 4月18日`, lesson: 5, parts: [3], label: `第5课 · 第三周`, sub: `生词造句 (5题)`, en: `Lesson 5 Week 3: Sentence Writing` },
+
+      { id: `w16`, weekNum: 16, dateRange: `4月19日 – 4月25日`, lesson: 6, parts: [1], label: `第6课 · 第一周`, sub: `看字选拼音 (10题) ＋ 课文阅读测验 (3题)`, en: `Lesson 6 Week 1: Pinyin Quiz & Passage Reading` },
+      { id: `w17`, weekNum: 17, dateRange: `4月26日 – 4月29日`, lesson: 6, parts: [2, 3], label: `第6课 · 第二至三周（结业冲刺）`, sub: `对话阅读测验 (3题) ＋ 句子重组 (5题) ＋ 生词造句 (5题)`, en: `Lesson 6 Weeks 2–3 Finale: Dialogue, Unscramble & Sentence Writing` }
+    ];
+
+    // =========================================================================
+    // APP STATE (persisted via window.notebookAppApi)
+    // =========================================================================
+    let appState = {
+      activeWeekId: `w01`,
+      filterLesson: 0,
+      showPinyin: false,
+      showEnglish: false,
+      speechRate: 0.95,
+      vocabAnswers: {},
+      readingAnswers: {},
+      unscrambleWork: {},
+      unscrambleChecked: {},
+      sentenceInputs: {},
+      sampleShown: {}
+    };
+
+    // Runtime TTS tracking
+    let activeSpeakId = null;
+    let speechPaused = false;
+    let speechVoices = [];
+    let currentUtteranceQueue = [];
+
+    function speakerIconSvg() {
+      return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
+    }
+
+    // =========================================================================
+    // PERSISTENCE
+    // =========================================================================
+    async function saveState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (e) {
+        // Ignore persistence errors silently in standalone mode
+      }
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign({}, appState, saved);
+          }
+        }
+      } catch (e) {
+        // Use defaults
+      }
+
+      initSpeechSynthesis();
+      applyToggleUI();
+      renderAll();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    // =========================================================================
+    // CHINESE TEXT-TO-SPEECH (zh-CN)
+    // =========================================================================
+    function initSpeechSynthesis() {
+      const statusEl = document.getElementById(`tts-status`);
+      if (!(`speechSynthesis` in window)) {
+        if (statusEl) {
+          statusEl.textContent = `当前浏览器不支持语音合成`;
+          statusEl.classList.add(`is-error`);
+        }
+        return;
+      }
+      function loadVoices() {
+        speechVoices = window.speechSynthesis.getVoices() || [];
+      }
+      loadVoices();
+      if (typeof window.speechSynthesis.onvoiceschanged !== `undefined`) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+      }
+      const rateSel = document.getElementById(`tts-rate`);
+      if (rateSel) rateSel.value = String(appState.speechRate || 0.95);
+    }
+
+    function pickChineseVoice() {
+      if (!speechVoices.length && `speechSynthesis` in window) {
+        speechVoices = window.speechSynthesis.getVoices() || [];
+      }
+      const exact = speechVoices.find(v => v.lang && v.lang.toLowerCase() === `zh-cn`);
+      if (exact) return exact;
+      const zhAny = speechVoices.find(v => v.lang && v.lang.toLowerCase().startsWith(`zh`));
+      return zhAny || null;
+    }
+
+    function setTtsStatus(text, mode) {
+      const statusEl = document.getElementById(`tts-status`);
+      const pauseBtn = document.getElementById(`btn-tts-pause`);
+      const stopBtn = document.getElementById(`btn-tts-stop`);
+      if (statusEl) {
+        statusEl.textContent = text;
+        statusEl.classList.remove(`is-speaking`, `is-error`);
+        if (mode === `speaking`) statusEl.classList.add(`is-speaking`);
+        if (mode === `error`) statusEl.classList.add(`is-error`);
+      }
+      const isActive = mode === `speaking` || mode === `paused`;
+      if (pauseBtn) {
+        pauseBtn.disabled = !isActive;
+        pauseBtn.textContent = speechPaused ? `继续` : `暂停`;
+      }
+      if (stopBtn) stopBtn.disabled = !isActive;
+    }
+
+    function refreshSpeakButtons() {
+      document.querySelectorAll(`.speak-btn`).forEach(btn => {
+        if (btn.dataset.speakId === activeSpeakId) {
+          btn.classList.add(`is-active`);
+        } else {
+          btn.classList.remove(`is-active`);
+        }
+      });
+    }
+
+    function speakText(text, label, btnId) {
+      if (!(`speechSynthesis` in window)) {
+        setTtsStatus(`浏览器不支持语音朗读功能`, `error`);
+        return;
+      }
+      const synth = window.speechSynthesis;
+      synth.cancel();
+      currentUtteranceQueue = [];
+      speechPaused = false;
+      activeSpeakId = btnId || null;
+      refreshSpeakButtons();
+
+      const cleanText = String(text || ``).replace(/……/g, ` `).replace(/／/g, `或`).trim();
+      if (!cleanText) return;
+
+      const utter = new SpeechSynthesisUtterance(cleanText);
+      const voice = pickChineseVoice();
+      if (voice) utter.voice = voice;
+      utter.lang = `zh-CN`;
+      utter.rate = Number(appState.speechRate) || 0.95;
+      utter.pitch = 1.0;
+
+      utter.onstart = function () {
+        setTtsStatus(`正在朗读：${label || cleanText.slice(0, 12)}`, `speaking`);
+      };
+      utter.onend = function () {
+        activeSpeakId = null;
+        speechPaused = false;
+        refreshSpeakButtons();
+        setTtsStatus(`朗读完成 · 语音就绪 (zh-CN)`, `idle`);
+      };
+      utter.onerror = function (ev) {
+        if (ev && ev.error === `interrupted`) return;
+        activeSpeakId = null;
+        speechPaused = false;
+        refreshSpeakButtons();
+        setTtsStatus(`朗读受限，请检查系统中文语音包`, `error`);
+      };
+
+      setTtsStatus(`正在准备朗读：${label || cleanText.slice(0, 12)}`, `speaking`);
+      synth.speak(utter);
+    }
+
+    function speakSequence(lines, label, btnId) {
+      if (!(`speechSynthesis` in window)) {
+        setTtsStatus(`浏览器不支持语音朗读功能`, `error`);
+        return;
+      }
+      const synth = window.speechSynthesis;
+      synth.cancel();
+      speechPaused = false;
+      activeSpeakId = btnId || null;
+      refreshSpeakButtons();
+
+      currentUtteranceQueue = lines.slice();
+      let idx = 0;
+
+      function nextLine() {
+        if (idx >= currentUtteranceQueue.length || activeSpeakId !== btnId) {
+          activeSpeakId = null;
+          speechPaused = false;
+          refreshSpeakButtons();
+          setTtsStatus(`朗读完成 · 语音就绪 (zh-CN)`, `idle`);
+          return;
+        }
+        const lineText = currentUtteranceQueue[idx];
+        const utter = new SpeechSynthesisUtterance(lineText);
+        const voice = pickChineseVoice();
+        if (voice) utter.voice = voice;
+        utter.lang = `zh-CN`;
+        utter.rate = Number(appState.speechRate) || 0.95;
+        utter.onstart = function () {
+          setTtsStatus(`正在朗读 ${label} (${idx + 1}/${currentUtteranceQueue.length})`, `speaking`);
+        };
+        utter.onend = function () {
+          idx += 1;
+          nextLine();
+        };
+        utter.onerror = function (ev) {
+          if (ev && ev.error === `interrupted`) return;
+          activeSpeakId = null;
+          refreshSpeakButtons();
+          setTtsStatus(`朗读出错，请检查浏览器语音设置`, `error`);
+        };
+        synth.speak(utter);
+      }
+
+      nextLine();
+    }
+
+    function togglePauseSpeech() {
+      if (!(`speechSynthesis` in window)) return;
+      const synth = window.speechSynthesis;
+      if (!synth.speaking && !synth.paused) return;
+      if (speechPaused) {
+        synth.resume();
+        speechPaused = false;
+        setTtsStatus(`继续朗读中…`, `speaking`);
+      } else {
+        synth.pause();
+        speechPaused = true;
+        setTtsStatus(`朗读已暂停`, `paused`);
+      }
+    }
+
+    function stopSpeech() {
+      if (`speechSynthesis` in window) {
+        window.speechSynthesis.cancel();
+      }
+      currentUtteranceQueue = [];
+      activeSpeakId = null;
+      speechPaused = false;
+      refreshSpeakButtons();
+      setTtsStatus(`已停止朗读 · 语音就绪 (zh-CN)`, `idle`);
+    }
+
+    function changeSpeechRate(val) {
+      appState.speechRate = Number(val) || 0.95;
+      saveState();
+    }
+
+    // =========================================================================
+    // TOGGLES: SHOW PINYIN / SHOW ENGLISH
+    // =========================================================================
+    function applyToggleUI() {
+      document.body.classList.toggle(`show-pinyin`, !!appState.showPinyin);
+      document.body.classList.toggle(`show-english`, !!appState.showEnglish);
+      const pyBtn = document.getElementById(`btn-toggle-pinyin`);
+      const enBtn = document.getElementById(`btn-toggle-english`);
+      if (pyBtn) pyBtn.setAttribute(`aria-pressed`, appState.showPinyin ? `true` : `false`);
+      if (enBtn) enBtn.setAttribute(`aria-pressed`, appState.showEnglish ? `true` : `false`);
+    }
+
+    function togglePinyin() {
+      appState.showPinyin = !appState.showPinyin;
+      applyToggleUI();
+      saveState();
+    }
+
+    function toggleEnglish() {
+      appState.showEnglish = !appState.showEnglish;
+      applyToggleUI();
+      saveState();
+    }
+
+    // =========================================================================
+    // COMPLETION & KPI CALCULATIONS
+    // =========================================================================
+    function getWeekProgress(week) {
+      const L = LESSONS[week.lesson];
+      let total = 0;
+      let done = 0;
+
+      if (week.parts.includes(1)) {
+        total += L.vocabQuiz.length + L.passageQuiz.length;
+        L.vocabQuiz.forEach((_, idx) => {
+          if (appState.vocabAnswers[`${L.num}_${idx}`] !== undefined) done += 1;
+        });
+        L.passageQuiz.forEach((_, idx) => {
+          if (appState.readingAnswers[`${L.num}_p_${idx}`] !== undefined) done += 1;
+        });
+      }
+      if (week.parts.includes(2)) {
+        total += L.dialogueQuiz.length + L.unscramble.length;
+        L.dialogueQuiz.forEach((_, idx) => {
+          if (appState.readingAnswers[`${L.num}_d_${idx}`] !== undefined) done += 1;
+        });
+        L.unscramble.forEach((_, idx) => {
+          if (appState.unscrambleChecked[`${L.num}_${idx}`]) done += 1;
+        });
+      }
+      if (week.parts.includes(3)) {
+        total += L.sentences.length;
+        L.sentences.forEach((_, idx) => {
+          const txt = (appState.sentenceInputs[`${L.num}_${idx}`] || ``).trim();
+          if (txt.length >= 2) done += 1;
+        });
+      }
+      return { done, total, isComplete: total > 0 && done === total };
+    }
+
+    function updateKPIs() {
+      let weeksDone = 0;
+      WEEKS.forEach(w => {
+        if (getWeekProgress(w).isComplete) weeksDone += 1;
+      });
+
+      let objAnswered = 0;
+      let objCorrect = 0;
+      let sentencesWritten = 0;
+
+      Object.values(LESSONS).forEach(L => {
+        L.vocabQuiz.forEach((item, idx) => {
+          const ans = appState.vocabAnswers[`${L.num}_${idx}`];
+          if (ans !== undefined) {
+            objAnswered += 1;
+            if (ans === item.ans) objCorrect += 1;
+          }
+        });
+        L.passageQuiz.forEach((item, idx) => {
+          const ans = appState.readingAnswers[`${L.num}_p_${idx}`];
+          if (ans !== undefined) {
+            objAnswered += 1;
+            if (ans === item.ans) objCorrect += 1;
+          }
+        });
+        L.dialogueQuiz.forEach((item, idx) => {
+          const ans = appState.readingAnswers[`${L.num}_d_${idx}`];
+          if (ans !== undefined) {
+            objAnswered += 1;
+            if (ans === item.ans) objCorrect += 1;
+          }
+        });
+        L.unscramble.forEach((item, idx) => {
+          const checked = appState.unscrambleChecked[`${L.num}_${idx}`];
+          if (checked) {
+            objAnswered += 1;
+            if (checked === `correct`) objCorrect += 1;
+          }
+        });
+        L.sentences.forEach((_, idx) => {
+          if ((appState.sentenceInputs[`${L.num}_${idx}`] || ``).trim().length >= 2) {
+            sentencesWritten += 1;
+          }
+        });
+      });
+
+      const pct = Math.round((weeksDone / WEEKS.length) * 100);
+      const acc = objAnswered > 0 ? Math.round((objCorrect / objAnswered) * 100) + `%` : `--%`;
+
+      const kWeeks = document.getElementById(`kpi-weeks`);
+      const kPct = document.getElementById(`kpi-percent`);
+      const kAcc = document.getElementById(`kpi-accuracy`);
+      const kAns = document.getElementById(`kpi-answered`);
+      const kSen = document.getElementById(`kpi-sentences`);
+      const kCurW = document.getElementById(`kpi-current-week`);
+      const kCurD = document.getElementById(`kpi-current-date`);
+
+      if (kWeeks) kWeeks.textContent = `${weeksDone} / ${WEEKS.length} 周`;
+      if (kPct) kPct.textContent = `完成率 ${pct}% · 已同步保存`;
+      if (kAcc) kAcc.textContent = acc;
+      if (kAns) kAns.textContent = `已作答 ${objAnswered} 题（对 ${objCorrect} 题）`;
+      if (kSen) kSen.textContent = `${sentencesWritten} / 30 句`;
+
+      const curWeek = WEEKS.find(w => w.id === appState.activeWeekId) || WEEKS[0];
+      if (kCurW) kCurW.textContent = `第 ${curWeek.weekNum} 周`;
+      if (kCurD) kCurD.textContent = curWeek.dateRange;
+    }
+
+    // =========================================================================
+    // NAVIGATION & RENDERING
+    // =========================================================================
+    function renderFilterPills() {
+      const container = document.getElementById(`lesson-filter`);
+      if (!container) return;
+      const filters = [
+        { val: 0, label: `全部` },
+        { val: 1, label: `第1课` },
+        { val: 2, label: `第2课` },
+        { val: 3, label: `第3课` },
+        { val: 4, label: `第4课` },
+        { val: 5, label: `第5课` },
+        { val: 6, label: `第6课` }
+      ];
+      container.innerHTML = filters.map(f => `
+        <button type="button" class="lesson-pill ${appState.filterLesson === f.val ? `is-active` : ``}" onclick="setLessonFilter(${f.val})">${f.label}</button>
+      `).join(``);
+    }
+
+    function setLessonFilter(lessonNum) {
+      appState.filterLesson = lessonNum;
+      renderFilterPills();
+      renderWeekList();
+    }
+
+    function renderWeekList() {
+      const list = document.getElementById(`week-list`);
+      if (!list) return;
+      const visible = appState.filterLesson === 0
+        ? WEEKS
+        : WEEKS.filter(w => w.lesson === appState.filterLesson);
+
+      list.innerHTML = visible.map(w => {
+        const prog = getWeekProgress(w);
+        const isSel = w.id === appState.activeWeekId;
+        return `
+          <button type="button" class="week-item ${isSel ? `is-selected` : ``} ${prog.isComplete ? `is-done` : ``}" onclick="selectWeek('${w.id}')">
+            <div>
+              <div class="week-date">第 ${w.weekNum} 周 · ${w.dateRange}</div>
+              <div class="week-name">${w.label}</div>
+            </div>
+            <span class="week-badge">${prog.done}/${prog.total}</span>
+            <div class="week-sub">${w.sub}</div>
+          </button>
+        `;
+      }).join(``);
+    }
+
+    function selectWeek(weekId) {
+      stopSpeech();
+      appState.activeWeekId = weekId;
+      saveState();
+      renderAll();
+    }
+
+    function stepWeek(delta) {
+      const idx = WEEKS.findIndex(w => w.id === appState.activeWeekId);
+      const next = idx + delta;
+      if (next >= 0 && next < WEEKS.length) {
+        selectWeek(WEEKS[next].id);
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || ``)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`);
+    }
+
+    function renderActiveWeek() {
+      const canvas = document.getElementById(`homework-canvas`);
+      if (!canvas) return;
+      const weekIdx = WEEKS.findIndex(w => w.id === appState.activeWeekId);
+      const week = WEEKS[weekIdx >= 0 ? weekIdx : 0];
+      const lesson = LESSONS[week.lesson];
+      const prog = getWeekProgress(week);
+
+      let html = `
+        <div class="week-banner">
+          <div>
+            <div class="kicker">第 ${week.weekNum} 周进度 · ${week.dateRange} · 已完成 ${prog.done}/${prog.total} 项</div>
+            <h2>${lesson.title}（${week.label.split(`·`)[1].trim()}）</h2>
+            <div class="py-line">${lesson.py}</div>
+            <div class="en-line">${lesson.en} · ${week.en}</div>
+          </div>
+          <div class="week-nav-btns">
+            <button type="button" class="btn btn-sm" onclick="stepWeek(-1)" ${weekIdx <= 0 ? `disabled` : ``}>← 上一周</button>
+            <button type="button" class="btn btn-sm" onclick="stepWeek(1)" ${weekIdx >= WEEKS.length - 1 ? `disabled` : ``}>下一周 →</button>
+          </div>
+        </div>
+      `;
+
+      // PART 1: 看字选拼音 + 课文阅读测验
+      if (week.parts.includes(1)) {
+        html += renderVocabSection(lesson);
+        html += renderPassageSection(lesson);
+      }
+
+      // PART 2: 对话阅读测验 + 句子重组
+      if (week.parts.includes(2)) {
+        html += renderDialogueSection(lesson);
+        html += renderUnscrambleSection(lesson);
+      }
+
+      // PART 3: 生词造句
+      if (week.parts.includes(3)) {
+        html += renderSentenceWritingSection(lesson);
+      }
+
+      canvas.innerHTML = html;
+      refreshSpeakButtons();
+    }
+
+    function renderVocabSection(lesson) {
+      const letters = [`A`, `B`, `C`, `D`];
+      const cards = lesson.vocabQuiz.map((item, idx) => {
+        const key = `${lesson.num}_${idx}`;
+        const chosen = appState.vocabAnswers[key];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = chosen === item.ans;
+        const speakId = `vocab_${key}`;
+
+        return `
+          <div class="q-card ${isAnswered ? (isCorrect ? `is-correct` : `is-wrong`) : ``}">
+            <div class="q-top">
+              <div>
+                <div class="q-word"><span class="q-num">${idx + 1}.</span>${escapeHtml(item.w)}</div>
+                ${isAnswered ? `<div class="py-line" style="display:block;">${escapeHtml(item.py)}</div>` : `<div class="py-line">答题后显示拼音（以免提前剧透）</div>`}
+                <div class="en-line">${escapeHtml(item.en)}</div>
+              </div>
+              <button type="button" class="speak-btn" data-speak-id="${speakId}" onclick="speakWord('${lesson.num}', ${idx}, '${speakId}')" title="朗读生词">
+                ${speakerIconSvg()} <span>朗读</span>
+              </button>
+            </div>
+            <div class="opt-list">
+              ${item.opts.map((opt, oIdx) => {
+                let cls = `opt-btn`;
+                if (isAnswered) {
+                  if (oIdx === chosen && oIdx === item.ans) cls += ` is-chosen-correct`;
+                  else if (oIdx === chosen && oIdx !== item.ans) cls += ` is-chosen-wrong`;
+                  else if (oIdx === item.ans) cls += ` is-reveal-correct`;
+                }
+                return `
+                  <button type="button" class="${cls}" onclick="answerVocab(${lesson.num}, ${idx}, ${oIdx})">
+                    <span>(${letters[oIdx]}) ${escapeHtml(opt)}</span>
+                  </button>
+                `;
+              }).join(``)}
+            </div>
+            <div class="q-feedback ${isAnswered ? (isCorrect ? `ok` : `err`) : ``}">
+              ${isAnswered ? (isCorrect ? `回答正确！拼音：${escapeHtml(item.py)}` : `再想想，正确答案是 (${letters[item.ans]}) ${escapeHtml(item.py)}`) : `请选择正确的拼音`}
+            </div>
+          </div>
+        `;
+      }).join(``);
+
+      return `
+        <section class="section-card">
+          <div class="section-header">
+            <div>
+              <h3 class="section-title">第一部分：看字选拼音（10 题）</h3>
+              <div class="section-subtitle">点击发音按钮听标准普通话朗读，选出正确的声调与拼音。</div>
+              <div class="en-line">Part 1: Choose the correct Pinyin for each Chinese word (10 questions).</div>
+            </div>
+            <button type="button" class="speak-btn" data-speak-id="all_vocab_${lesson.num}" onclick="speakAllVocab(${lesson.num})">
+              ${speakerIconSvg()} <span>连读全部生词</span>
+            </button>
+          </div>
+          <div class="quiz-grid">${cards}</div>
+        </section>
+      `;
+    }
+
+    function renderPassageSection(lesson) {
+      const letters = [`A`, `B`, `C`, `D`];
+      const sentencesHtml = lesson.passage.map((s, idx) => {
+        const sid = `p_sent_${lesson.num}_${idx}`;
+        return `
+          <div class="sentence-row">
+            <div class="sentence-content">
+              <div class="zh-text">${escapeHtml(s.zh)}</div>
+              <div class="py-line">${escapeHtml(s.py)}</div>
+              <div class="en-line">${escapeHtml(s.en)}</div>
+            </div>
+            <button type="button" class="speak-btn" data-speak-id="${sid}" onclick="speakPassageLine(${lesson.num}, ${idx}, '${sid}')">
+              ${speakerIconSvg()} <span>读此句</span>
+            </button>
+          </div>
+        `;
+      }).join(``);
+
+      const quizHtml = lesson.passageQuiz.map((qItem, idx) => {
+        const key = `${lesson.num}_p_${idx}`;
+        const chosen = appState.readingAnswers[key];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = chosen === qItem.ans;
+        const qSid = `pq_${key}`;
+
+        return `
+          <div class="q-card ${isAnswered ? (isCorrect ? `is-correct` : `is-wrong`) : ``}">
+            <div class="q-top">
+              <div>
+                <div class="zh-text"><span class="q-num">${idx + 1}.</span>${escapeHtml(qItem.q)}</div>
+                <div class="py-line">${escapeHtml(qItem.py)}</div>
+                <div class="en-line">${escapeHtml(qItem.en)}</div>
+              </div>
+              <button type="button" class="speak-btn" data-speak-id="${qSid}" onclick="speakQuizQuestion(${lesson.num}, 'p', ${idx}, '${qSid}')">
+                ${speakerIconSvg()} <span>读题</span>
+              </button>
+            </div>
+            <div class="opt-list is-stacked">
+              ${qItem.opts.map((opt, oIdx) => {
+                let cls = `opt-btn`;
+                if (isAnswered) {
+                  if (oIdx === chosen && oIdx === qItem.ans) cls += ` is-chosen-correct`;
+                  else if (oIdx === chosen && oIdx !== qItem.ans) cls += ` is-chosen-wrong`;
+                  else if (oIdx === qItem.ans) cls += ` is-reveal-correct`;
+                }
+                return `
+                  <button type="button" class="${cls}" onclick="answerReading(${lesson.num}, 'p', ${idx}, ${oIdx})">
+                    <span>(${letters[oIdx]}) ${escapeHtml(opt.zh)}</span>
+                    <span class="py-line">${escapeHtml(opt.py)}</span>
+                    <span class="en-line">${escapeHtml(opt.en)}</span>
+                  </button>
+                `;
+              }).join(``)}
+            </div>
+            <div class="q-feedback ${isAnswered ? (isCorrect ? `ok` : `err`) : ``}">
+              ${isAnswered ? (isCorrect ? `回答正确！` : `正确答案是 (${letters[qItem.ans]}) ${escapeHtml(qItem.opts[qItem.ans].zh)}`) : `请选择正确答案`}
+            </div>
+          </div>
+        `;
+      }).join(``);
+
+      return `
+        <section class="section-card">
+          <div class="section-header">
+            <div>
+              <h3 class="section-title">第二部分：课文阅读测验（3 题）</h3>
+              <div class="section-subtitle">阅读并跟读课文，开启顶部开关可查看每句话的拼音与英文翻译。</div>
+              <div class="en-line">Part 2: Passage Reading Comprehension (3 questions).</div>
+            </div>
+            <button type="button" class="speak-btn" data-speak-id="full_passage_${lesson.num}" onclick="speakFullPassage(${lesson.num})">
+              ${speakerIconSvg()} <span>朗读全文</span>
+            </button>
+          </div>
+          <div class="reading-box">${sentencesHtml}</div>
+          <div class="quiz-grid">${quizHtml}</div>
+        </section>
+      `;
+    }
+
+    function renderDialogueSection(lesson) {
+      const letters = [`A`, `B`, `C`, `D`];
+      const linesHtml = lesson.dialogue.map((d, idx) => {
+        const sid = `d_sent_${lesson.num}_${idx}`;
+        return `
+          <div class="sentence-row">
+            <div class="sentence-content">
+              <div class="zh-text">
+                <span class="speaker-tag">${escapeHtml(d.sp)}</span>${escapeHtml(d.zh)}
+              </div>
+              <div class="py-line">${escapeHtml(d.spPy)}: ${escapeHtml(d.py)}</div>
+              <div class="en-line">${escapeHtml(d.spEn)}: ${escapeHtml(d.en)}</div>
+            </div>
+            <button type="button" class="speak-btn" data-speak-id="${sid}" onclick="speakDialogueLine(${lesson.num}, ${idx}, '${sid}')">
+              ${speakerIconSvg()} <span>读此句</span>
+            </button>
+          </div>
+        `;
+      }).join(``);
+
+      const quizHtml = lesson.dialogueQuiz.map((qItem, idx) => {
+        const key = `${lesson.num}_d_${idx}`;
+        const chosen = appState.readingAnswers[key];
+        const isAnswered = chosen !== undefined;
+        const isCorrect = chosen === qItem.ans;
+        const qSid = `dq_${key}`;
+
+        return `
+          <div class="q-card ${isAnswered ? (isCorrect ? `is-correct` : `is-wrong`) : ``}">
+            <div class="q-top">
+              <div>
+                <div class="zh-text"><span class="q-num">${idx + 1}.</span>${escapeHtml(qItem.q)}</div>
+                <div class="py-line">${escapeHtml(qItem.py)}</div>
+                <div class="en-line">${escapeHtml(qItem.en)}</div>
+              </div>
+              <button type="button" class="speak-btn" data-speak-id="${qSid}" onclick="speakQuizQuestion(${lesson.num}, 'd', ${idx}, '${qSid}')">
+                ${speakerIconSvg()} <span>读题</span>
+              </button>
+            </div>
+            <div class="opt-list is-stacked">
+              ${qItem.opts.map((opt, oIdx) => {
+                let cls = `opt-btn`;
+                if (isAnswered) {
+                  if (oIdx === chosen && oIdx === qItem.ans) cls += ` is-chosen-correct`;
+                  else if (oIdx === chosen && oIdx !== qItem.ans) cls += ` is-chosen-wrong`;
+                  else if (oIdx === qItem.ans) cls += ` is-reveal-correct`;
+                }
+                return `
+                  <button type="button" class="${cls}" onclick="answerReading(${lesson.num}, 'd', ${idx}, ${oIdx})">
+                    <span>(${letters[oIdx]}) ${escapeHtml(opt.zh)}</span>
+                    <span class="py-line">${escapeHtml(opt.py)}</span>
+                    <span class="en-line">${escapeHtml(opt.en)}</span>
+                  </button>
+                `;
+              }).join(``)}
+            </div>
+            <div class="q-feedback ${isAnswered ? (isCorrect ? `ok` : `err`) : ``}">
+              ${isAnswered ? (isCorrect ? `回答正确！` : `正确答案是 (${letters[qItem.ans]}) ${escapeHtml(qItem.opts[qItem.ans].zh)}`) : `请选择正确答案`}
+            </div>
+          </div>
+        `;
+      }).join(``);
+
+      return `
+        <section class="section-card">
+          <div class="section-header">
+            <div>
+              <h3 class="section-title">第一部分：对话阅读测验（3 题）</h3>
+              <div class="section-subtitle">点击“朗读全部对话”逐句收听人物对话，然后完成下方选择题。</div>
+              <div class="en-line">Part 1: Dialogue Reading Comprehension (3 questions).</div>
+            </div>
+            <button type="button" class="speak-btn" data-speak-id="full_dialogue_${lesson.num}" onclick="speakFullDialogue(${lesson.num})">
+              ${speakerIconSvg()} <span>朗读全部对话</span>
+            </button>
+          </div>
+          <div class="reading-box">${linesHtml}</div>
+          <div class="quiz-grid">${quizHtml}</div>
+        </section>
+      `;
+    }
+
+    function renderUnscrambleSection(lesson) {
+      const cards = lesson.unscramble.map((item, idx) => {
+        const key = `${lesson.num}_${idx}`;
+        const picked = appState.unscrambleWork[key] || [];
+        const status = appState.unscrambleChecked[key];
+        const sid = `unsc_${key}`;
+
+        const placedChips = picked.length
+          ? picked.map((pieceIdx, pos) => {
+              const p = item.pieces[pieceIdx];
+              return `
+                <button type="button" class="word-chip is-placed" onclick="removeUnscramblePiece(${lesson.num}, ${idx}, ${pos})" title="点击移回词卡">
+                  <span>${escapeHtml(p.zh)}</span>
+                  <span class="chip-py">${escapeHtml(p.py)}</span>
+                  <span class="chip-en">${escapeHtml(p.en)}</span>
+                </button>
+              `;
+            }).join(``)
+          : `<span style="font-size:0.84375rem;color:var(--on-surface-variant);">请按顺序点击下方词语卡片组合成完整句子…</span>`;
+
+        const bankChips = item.pieces.map((p, pieceIdx) => {
+          const used = picked.includes(pieceIdx);
+          return `
+            <button type="button" class="word-chip" ${used ? `disabled` : ``} onclick="addUnscramblePiece(${lesson.num}, ${idx}, ${pieceIdx})">
+              <span>${escapeHtml(p.zh)}</span>
+              <span class="chip-py">${escapeHtml(p.py)}</span>
+              <span class="chip-en">${escapeHtml(p.en)}</span>
+            </button>
+          `;
+        }).join(``);
+
+        const builtSentence = picked.map(pIdx => item.pieces[pIdx].zh).join(``);
+
+        return `
+          <div class="unscramble-card">
+            <div class="q-top">
+              <div>
+                <strong><span class="q-num">${idx + 1}.</span>重组句子（点击词语卡片排列顺序）</strong>
+                <div class="en-line">Sentence Hint: ${escapeHtml(item.en)}</div>
+              </div>
+              <button type="button" class="speak-btn" data-speak-id="${sid}" onclick="speakUnscrambleAnswer(${lesson.num}, ${idx}, '${sid}')">
+                ${speakerIconSvg()} <span>听示范句</span>
+              </button>
+            </div>
+            <div class="answer-tray" aria-label="已排列的句子">${placedChips}</div>
+            <div class="chip-bank" aria-label="备选词语卡片">${bankChips}</div>
+            <div class="unscramble-actions">
+              <button type="button" class="btn btn-primary btn-sm" onclick="checkUnscramble(${lesson.num}, ${idx})" ${picked.length !== item.pieces.length ? `disabled` : ``}>检查答案</button>
+              <button type="button" class="btn btn-sm" onclick="resetUnscramble(${lesson.num}, ${idx})">清空重排</button>
+              <button type="button" class="btn btn-sm" onclick="revealUnscramble(${lesson.num}, ${idx})">查看参考答案</button>
+              ${status === `correct` ? `<span class="q-feedback ok">✓ 语序完全正确！</span>` : ``}
+              ${status === `wrong` ? `<span class="q-feedback err">✗ 语序还需调整（当前：${escapeHtml(builtSentence)}）</span>` : ``}
+            </div>
+            ${(status === `correct` || status === `revealed`) ? `
+              <div class="answer-reveal">
+                <div><strong>参考句：</strong>${escapeHtml(item.ans)}</div>
+                <div class="py-line" style="display:block;">${escapeHtml(item.py)}</div>
+                <div class="en-line" style="display:block;">${escapeHtml(item.en)}</div>
+              </div>
+            ` : ``}
+          </div>
+        `;
+      }).join(``);
+
+      return `
+        <section class="section-card">
+          <div class="section-header">
+            <div>
+              <h3 class="section-title">第二部分：句子重组 Unscramble（5 题）</h3>
+              <div class="section-subtitle">点击下方词块按正确中文语序拼出完整句子；点击已放入的词块可撤回。</div>
+              <div class="en-line">Part 2: Unscramble the words to form complete Chinese sentences (5 questions).</div>
+            </div>
+          </div>
+          <div class="unscramble-list">${cards}</div>
+        </section>
+      `;
+    }
+
+    function renderSentenceWritingSection(lesson) {
+      const cards = lesson.sentences.map((item, idx) => {
+        const key = `${lesson.num}_${idx}`;
+        const val = appState.sentenceInputs[key] || ``;
+        const showSample = !!appState.sampleShown[key];
+        const inputId = `writing_${key}`;
+        const wordSid = `sw_${key}`;
+        const sampleSid = `ss_${key}`;
+
+        return `
+          <div class="writing-card">
+            <div class="target-word-header">
+              <div>
+                <div class="target-word"><span class="q-num">${idx + 1}.</span>${escapeHtml(item.w)}</div>
+                <div class="py-line">${escapeHtml(item.py)}</div>
+                <div class="en-line">${escapeHtml(item.en)}</div>
+              </div>
+              <button type="button" class="speak-btn" data-speak-id="${wordSid}" onclick="speakSentencePrompt(${lesson.num}, ${idx}, '${wordSid}')">
+                ${speakerIconSvg()} <span>朗读生词</span>
+              </button>
+            </div>
+            <div>
+              <label class="writing-label" for="${inputId}">请用「${escapeHtml(item.w)}」造一个完整的简体中文句子：</label>
+              <textarea id="${inputId}" class="sentence-input" oninput="updateSentenceInput(${lesson.num}, ${idx}, this.value)" placeholder="在这里输入你的造句…">${escapeHtml(val)}</textarea>
+            </div>
+            <div class="writing-footer">
+              <div style="display:flex;flex-wrap:wrap;gap:var(--space-sm);align-items:center;">
+                <button type="button" class="btn btn-sm" onclick="toggleSampleSentence(${lesson.num}, ${idx})">${showSample ? `隐藏例句` : `查看例句提示`}</button>
+                ${val.trim().length >= 2 ? `<button type="button" class="speak-btn" data-speak-id="my_${key}" onclick="speakMySentence(${lesson.num}, ${idx}, 'my_${key}')">${speakerIconSvg()} <span>朗读我的句子</span></button>` : ``}
+              </div>
+              <span style="font-size:0.8125rem;color:${val.trim().length >= 2 ? `var(--positive)` : `var(--on-surface-variant)`};">
+                ${val.trim().length >= 2 ? `✓ 已填写（${val.trim().length} 字）` : `尚未填写`}
+              </span>
+            </div>
+            ${showSample ? `
+              <div class="sample-box">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:var(--space-sm);">
+                  <div>
+                    <div><strong>例句：</strong>${escapeHtml(item.sample)}</div>
+                    <div class="py-line" style="display:block;">${escapeHtml(item.samplePy)}</div>
+                    <div class="en-line" style="display:block;">${escapeHtml(item.sampleEn)}</div>
+                  </div>
+                  <button type="button" class="speak-btn" data-speak-id="${sampleSid}" onclick="speakSampleSentence(${lesson.num}, ${idx}, '${sampleSid}')">
+                    ${speakerIconSvg()} <span>朗读例句</span>
+                  </button>
+                </div>
+              </div>
+            ` : ``}
+          </div>
+        `;
+      }).join(``);
+
+      return `
+        <section class="section-card">
+          <div class="section-header">
+            <div>
+              <h3 class="section-title">生词造句练习（5 题）</h3>
+              <div class="section-subtitle">请用下列第 ${lesson.num} 课生词或句型各造一个完整的句子，并可朗读检查自己的句子。</div>
+              <div class="en-line">Sentence Writing: Make a complete sentence using each target word or grammar pattern (5 items).</div>
+            </div>
+          </div>
+          <div class="writing-list">${cards}</div>
+        </section>
+      `;
+    }
+
+    function renderAll() {
+      renderFilterPills();
+      renderWeekList();
+      renderActiveWeek();
+      updateKPIs();
+    }
+
+    // =========================================================================
+    // INTERACTION HANDLERS (hoisted function declarations)
+    // =========================================================================
+    function answerVocab(lessonNum, qIdx, optIdx) {
+      appState.vocabAnswers[`${lessonNum}_${qIdx}`] = optIdx;
+      saveState();
+      renderActiveWeek();
+      renderWeekList();
+      updateKPIs();
+    }
+
+    function answerReading(lessonNum, type, qIdx, optIdx) {
+      appState.readingAnswers[`${lessonNum}_${type}_${qIdx}`] = optIdx;
+      saveState();
+      renderActiveWeek();
+      renderWeekList();
+      updateKPIs();
+    }
+
+    function addUnscramblePiece(lessonNum, qIdx, pieceIdx) {
+      const key = `${lessonNum}_${qIdx}`;
+      const arr = appState.unscrambleWork[key] || [];
+      if (!arr.includes(pieceIdx)) {
+        arr.push(pieceIdx);
+        appState.unscrambleWork[key] = arr;
+        delete appState.unscrambleChecked[key];
+        saveState();
+        renderActiveWeek();
+        updateKPIs();
+      }
+    }
+
+    function removeUnscramblePiece(lessonNum, qIdx, pos) {
+      const key = `${lessonNum}_${qIdx}`;
+      const arr = appState.unscrambleWork[key] || [];
+      arr.splice(pos, 1);
+      appState.unscrambleWork[key] = arr;
+      delete appState.unscrambleChecked[key];
+      saveState();
+      renderActiveWeek();
+      updateKPIs();
+    }
+
+    function checkUnscramble(lessonNum, qIdx) {
+      const item = LESSONS[lessonNum].unscramble[qIdx];
+      const key = `${lessonNum}_${qIdx}`;
+      const picked = appState.unscrambleWork[key] || [];
+      const built = picked.map(i => item.pieces[i].zh).join(``);
+      const isRight = built === item.ans;
+      appState.unscrambleChecked[key] = isRight ? `correct` : `wrong`;
+      saveState();
+      renderActiveWeek();
+      renderWeekList();
+      updateKPIs();
+    }
+
+    function resetUnscramble(lessonNum, qIdx) {
+      const key = `${lessonNum}_${qIdx}`;
+      appState.unscrambleWork[key] = [];
+      delete appState.unscrambleChecked[key];
+      saveState();
+      renderActiveWeek();
+      renderWeekList();
+      updateKPIs();
+    }
+
+    function revealUnscramble(lessonNum, qIdx) {
+      const item = LESSONS[lessonNum].unscramble[qIdx];
+      const key = `${lessonNum}_${qIdx}`;
+      appState.unscrambleWork[key] = item.ansOrder.slice();
+      appState.unscrambleChecked[key] = `revealed`;
+      saveState();
+      renderActiveWeek();
+      renderWeekList();
+      updateKPIs();
+    }
+
+    function updateSentenceInput(lessonNum, idx, value) {
+      const key = `${lessonNum}_${idx}`;
+      appState.sentenceInputs[key] = value;
+      saveState();
+      updateKPIs();
+      renderWeekList();
+    }
+
+    function toggleSampleSentence(lessonNum, idx) {
+      const key = `${lessonNum}_${idx}`;
+      appState.sampleShown[key] = !appState.sampleShown[key];
+      saveState();
+      renderActiveWeek();
+    }
+
+    // Speech dispatch helpers
+    function speakWord(lessonNum, idx, sid) {
+      const item = LESSONS[lessonNum].vocabQuiz[idx];
+      speakText(item.w, item.w, sid);
+    }
+
+    function speakAllVocab(lessonNum) {
+      const words = LESSONS[lessonNum].vocabQuiz.map(v => v.w);
+      speakSequence(words, `第 ${lessonNum} 课生词`, `all_vocab_${lessonNum}`);
+    }
+
+    function speakPassageLine(lessonNum, idx, sid) {
+      const line = LESSONS[lessonNum].passage[idx];
+      speakText(line.zh, `第 ${lessonNum} 课课文第 ${idx + 1} 句`, sid);
+    }
+
+    function speakFullPassage(lessonNum) {
+      const lines = LESSONS[lessonNum].passage.map(s => s.zh);
+      speakSequence(lines, `第 ${lessonNum} 课课文`, `full_passage_${lessonNum}`);
+    }
+
+    function speakDialogueLine(lessonNum, idx, sid) {
+      const line = LESSONS[lessonNum].dialogue[idx];
+      speakText(line.zh, `${line.sp}：${line.zh.slice(0, 10)}`, sid);
+    }
+
+    function speakFullDialogue(lessonNum) {
+      const lines = LESSONS[lessonNum].dialogue.map(d => d.zh);
+      speakSequence(lines, `第 ${lessonNum} 课对话`, `full_dialogue_${lessonNum}`);
+    }
+
+    function speakQuizQuestion(lessonNum, type, idx, sid) {
+      const arr = type === `p` ? LESSONS[lessonNum].passageQuiz : LESSONS[lessonNum].dialogueQuiz;
+      const q = arr[idx];
+      speakText(q.q, `测验第 ${idx + 1} 题`, sid);
+    }
+
+    function speakUnscrambleAnswer(lessonNum, idx, sid) {
+      const item = LESSONS[lessonNum].unscramble[idx];
+      speakText(item.ans, `重组示范句 ${idx + 1}`, sid);
+    }
+
+    function speakSentencePrompt(lessonNum, idx, sid) {
+      const item = LESSONS[lessonNum].sentences[idx];
+      speakText(item.w, item.w, sid);
+    }
+
+    function speakSampleSentence(lessonNum, idx, sid) {
+      const item = LESSONS[lessonNum].sentences[idx];
+      speakText(item.sample, `例句 ${idx + 1}`, sid);
+    }
+
+    function speakMySentence(lessonNum, idx, sid) {
+      const txt = appState.sentenceInputs[`${lessonNum}_${idx}`] || ``;
+      speakText(txt, `我的造句 ${idx + 1}`, sid);
+    }
+
+    // Export & Reset
+    function exportSummary() {
+      const lines = [`春季学期每周中文作业学习记录（1月4日 – 4月29日）`, `==========================================`];
+      Object.values(LESSONS).forEach(L => {
+        lines.push(`\n${L.title}`);
+        let vRight = 0;
+        L.vocabQuiz.forEach((v, i) => { if (appState.vocabAnswers[`${L.num}_${i}`] === v.ans) vRight++; });
+        lines.push(`- 看字选拼音：答对 ${vRight} / ${L.vocabQuiz.length}`);
+
+        let pRight = 0;
+        L.passageQuiz.forEach((q, i) => { if (appState.readingAnswers[`${L.num}_p_${i}`] === q.ans) pRight++; });
+        lines.push(`- 课文阅读测验：答对 ${pRight} / ${L.passageQuiz.length}`);
+
+        let dRight = 0;
+        L.dialogueQuiz.forEach((q, i) => { if (appState.readingAnswers[`${L.num}_d_${i}`] === q.ans) dRight++; });
+        lines.push(`- 对话阅读测验：答对 ${dRight} / ${L.dialogueQuiz.length}`);
+
+        let uRight = 0;
+        L.unscramble.forEach((_, i) => { if (appState.unscrambleChecked[`${L.num}_${i}`] === `correct`) uRight++; });
+        lines.push(`- 句子重组：正确 ${uRight} / ${L.unscramble.length}`);
+
+        lines.push(`- 生词造句：`);
+        L.sentences.forEach((s, i) => {
+          const ans = (appState.sentenceInputs[`${L.num}_${i}`] || ``).trim();
+          lines.push(`  ${i + 1}. [${s.w}] ${ans || `（未填写）`}`);
+        });
+      });
+
+      const content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `中文每周作业记录_第1至6课.txt`
+        });
+      }
+    }
+
+    function resetAllProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `再次点击确认重置`;
+        setTimeout(function () {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            btn.textContent = `重置全部进度`;
+          }
+        }, 4000);
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `重置全部进度`;
+      stopSpeech();
+      appState.vocabAnswers = {};
+      appState.readingAnswers = {};
+      appState.unscrambleWork = {};
+      appState.unscrambleChecked = {};
+      appState.sentenceInputs = {};
+      appState.sampleShown = {};
+      saveState();
+      renderAll();
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
